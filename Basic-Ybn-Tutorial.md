@@ -10,4 +10,10 @@ To start please install sollumz as a plugin in blender, you can find out how on 
 # Importing objects
 To import a object into blender you can go to _File > Import_
 
-![b419254f04c8c9d430297291f388d847](https://user-images.githubusercontent.com/35295214/137430889-b7e6bb66-b059-4d98-94d0-7e9dfe01cf46.png)
+![import image](https://user-images.githubusercontent.com/35295214/137431027-c5997548-ec19-4c54-8aa7-9dded89bbb5f.png)
+
+a file browser will then appear where you can select your YBN file you want to import 
+
+## General Overview of YBN Hierarchy
+
+Once you import a YBN you will see in the hierarchy all of the items you imported.
