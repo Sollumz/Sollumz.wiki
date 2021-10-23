@@ -10,7 +10,9 @@ Blender plugin to import codewalker converter xml files from GTA V
   
 **Supported Formats (Export)**
   * YDR
-  
+  * YDD
+  * YBN
+
 **General Features**
   * Fast import
   * Auto textures loading
