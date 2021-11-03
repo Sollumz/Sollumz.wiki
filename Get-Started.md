@@ -1,5 +1,3 @@
-# Get Started
-
 Welcome to Sollumz — a GTA V modding suite for Blender.
 
 Here you will find all the information you need to get started using Sollumz. Follow the instructions below to install.
