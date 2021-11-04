@@ -29,7 +29,7 @@ The base of a static collision is its Bound Composite. This object will be the p
 
 ***
 
-### Import/Export Options
+## Import/Export Options
 * **Import Directory** - Imports all Codewalker XML files the directory provided.
 
 * **Export All** - Exports all Sollumz objects in the active scene.
