@@ -1,7 +1,7 @@
 ### Accessing the tools
 The tools menu can be found in the 3D view sidebar
 
-![tools location](https://user-images.githubusercontent.com/46362482/140246942-457a7abc-cfd4-42cc-8425-ea9fe6f979fd.gif)
+<img src="https://user-images.githubusercontent.com/46362482/140246942-457a7abc-cfd4-42cc-8425-ea9fe6f979fd.gif" alt="tools location" width="200"/>
 
 ***
 
@@ -46,13 +46,11 @@ This only works on objects that have mesh data. The YBN format requires that eac
 ### Flag Presets
 Flag presets allow you to quickly set collision flags for a Bound Geometry or Bound GeometryBVH object. If you have made any flag presets that you think may be useful to others please share them and we may bundle them with Sollumz!
 
-The flag presets are _not_ located in the tools panel, but instead located in the **Collision Flags** sub-panel of a Bound Geometry/GeometryBVH's object properties panel.
+* **Save Flag Preset** will save the current flags selection with the name provided. These files are stored in `addons/Sollumz/ybn/flag_presets.xml`.
+* **Delete Flag Preset** deletes the selected flag preset (be careful this cannot be undone!) and **Apply Flags Preset** applies the selected flag preset to the object.
+* **Clear Collision Flags** clears all selected flags from the object.
 
-![flag presets location](https://i.imgur.com/XwD8rBK.gif)
+The flag presets are _not_ located in the tools panel, but instead located in the **Collision Flags** sub-panel of a Bound Geometry/GeometryBVH's object properties panel:
 
-**Save Flag Preset** will save the current flags selection with the name provided. These files are stored in `addons/Sollumz/ybn/flag_presets.xml`.
-
-**Delete Flag Preset** deletes the selected flag preset (be careful this cannot be undone!) and **Apply Flags Preset** applies the selected flag preset to the object.
-
-**Clear Collision Flags** clears all selected flags from the object.
+<img src="https://i.imgur.com/XwD8rBK.gif" alt="flag presets location" width="550"/>
 
