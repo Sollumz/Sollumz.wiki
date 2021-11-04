@@ -17,7 +17,7 @@ Next, we will apply some collision materials to the [Bound Polygon Mesh](https:/
 You can add as many materials as you would like to a [Bound Polygon Mesh](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-mesh), but not the other bound types. After this, you can go into edit mode and assign these materials to individual faces.
 
 ### 3. Apply collision flags
-You will also want to apply some collision flags. These flags vary depending on what type of collision you are creating. In most cases, you will want to [apply the default flags preset](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-mesh). 
+You will also want to apply some collision flags. These flags vary depending on what type of collision you are creating. In most cases, you will want to [apply the default flags preset](https://github.com/Skylumz/Sollumz/wiki/Tools#flag-presets). 
 
 ### 3. Export
 You're all set! This is all you have to do to make a working collision!
