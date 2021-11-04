@@ -1,1 +1,1 @@
-[Ybn Tutorial](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial)
+[Ybn Tutorial](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial) | [Ydr Tutorial](https://github.com/Skylumz/Sollumz/wiki/Basic-Ydr-Creation-Tutorial)
