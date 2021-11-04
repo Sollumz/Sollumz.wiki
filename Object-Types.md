@@ -1,5 +1,3 @@
-(TODO) 
-
 ## Static Collisions (.ybn.xml)
 ### Bound Composite
 The base object for a static collision. All other collision objects are parented to this object.
@@ -31,13 +29,21 @@ Collision materials define how a particular collision will behave in-game. These
 
 ## Drawables (.ydr.xml)
 ### Drawable
-### Drawable Dictionary
+The Drawable is the base object for a .ydr.xml-based object and all Drawable-related objects are parented to this object.
+ 
 ### Drawable Model
+Drawable Models are parented to a Drawable object and can contain Geometry objects.
+
 ### Geometry
-### LOD
-### Skeleton
+Geometry objects are parented to Drawable Model objects and contain the Geometry that make up a Drawable.
+
+***
+
+## Drawable Dictionary (.ydd.xml)
+Drawable Dictionary objects allow for grouping multiple Drawables.
 
 ***
 
 ## Fragments (.yft.xml)
 ### Fragment
+Fragment objects can contain Drawables, Static Collisions, and physics properties. Fragments can also contain glass windows and shatter maps.
