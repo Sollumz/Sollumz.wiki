@@ -1,0 +1,1 @@
+[Ybn Tutorial](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial)
