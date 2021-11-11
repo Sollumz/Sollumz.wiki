@@ -1,2 +1,0 @@
-### "ModuleNotFoundError: No module named 'Sollumz'" error when enabling the addon
-Make sure the Sollumz folder is named "Sollumz" (case-sensitive)! This error is due to Python imports not locating the module because the folder is named differently.
