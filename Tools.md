@@ -23,9 +23,9 @@ This tool allows you to quickly paint all vertices of an object one color.
 ## Drawable Tools
 
 ### Create Shader
-This tools allows you to create a GTA V shader material on the selected object(s) (must be a Geometry object). Simply select a shader and click "Create Shader Material". If you're not sure which shader to use and just want a basic image texture, choose the default shader. 
+This tools allows you to create a GTA V shader material on the selected object(s) (must be a Geometry object). Simply select a shader and click "Create Shader Material". If you're not sure which shader to use and just want a basic image texture, choose the default shader. (note: The .ydr.xml file format only allows for one material per Geometry object, so if you export a model that has geometries with multiple materials, those geometries will be split up by each material in the exported file. This shouldn't be a problem for most people though.)
 
-Note: The .ydr.xml file format only allows for one material per Geometry object, so if you export a model that has geometries with multiple materials, those geometries will be split up by each material in the exported file. This shouldn't be a problem for most people though.
+<img src="https://user-images.githubusercontent.com/35295214/141403487-ec9c4f38-9b12-4fa9-a2ef-7b085258a6c6.gif" alt="creating a shader" width="800" />
 
 ### Create Drawable Objects
 These operators allow you to create various different Drawable objects. 
