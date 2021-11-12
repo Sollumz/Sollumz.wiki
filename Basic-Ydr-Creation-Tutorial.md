@@ -18,16 +18,19 @@ Other wise the materials that were on it will be deleted and replaced with "Defa
 
 <img src="https://user-images.githubusercontent.com/35295214/141403487-ec9c4f38-9b12-4fa9-a2ef-7b085258a6c6.gif" alt="creating a shader" width="800" />
 
-Then you will have to go into the **Shading Tab** and assign the textures you would like to use accordingly.
+Then you will have to go into the **Shading Tab** and assign the textures you would like to use accordingly. (note: Codewalker will not import any other image file format other than **.DDS**)
 
 <img src="https://user-images.githubusercontent.com/35295214/141403876-ae60543a-57c3-4e62-ad24-04d15b61d114.gif" alt="assigning textures" width="800" />
 
 To edit the shaders parameters go into the material properties tab and open the sollumz drop down menu.
 
-
 <img src="https://user-images.githubusercontent.com/35295214/141404080-ef713ad3-653a-4fb5-a703-32f8d0126a2f.gif" alt="editing shaders parameters" width="800" />
 
-### 3. Apply all object properties (LOD level, LOD distances)
+For this model i am going to make the textures embedded. To do this I will go into the material properties tab and then open the sollumz drop down menu. From here I can select each image node and check embedded and also adjust my embedded texture properties (note: most of the embedded texture properties will be overwritten with the exact data on import with Codewalker) 
+
+<img src="https://user-images.githubusercontent.com/35295214/141407238-9a5c26f0-916a-4ab2-8934-213cbbee695d.gif" alt="editing shaders parameters" width="800" />
+
+### 3. Apply all drawable extras (LOD level, LOD distances, vertex colors)
 You might also want to edit some other properties you can adjust the lod levels by selecting the drawable object and clicking the object properties tab and opening the sollumz drop down menu. 
 
 <img src="https://user-images.githubusercontent.com/35295214/141404842-a752d90a-7482-4a1a-a485-411706c051c1.PNG" alt="lod distances" width="800" />
@@ -35,6 +38,10 @@ You might also want to edit some other properties you can adjust the lod levels 
 You can also adjust the lod level of the object by clicking on the drawable models underneath the drawable object. Remember whatever lod level you set this then all of the drawable geometries underneath it will be in that lod level. You may have multiple drawable models with the same lod level (although not suggested) 
 
 <img src="https://user-images.githubusercontent.com/35295214/141404596-8b31d3f4-5a7b-4368-b278-049c886faac9.PNG" alt="lod level" width="800" />
+
+If you want to change the vertex colors to a custom color you can either use blenders default [vertex color paint mode](https://www.youtube.com/watch?v=8mNk6r_bwxI) (note: the conversion tool will create a vertex color layer if one is not already on your model) If you would like to just paint all of the vertex colors a single color quickly you can also you [sollumz vertex painter](https://github.com/Skylumz/Sollumz/wiki/Tools#vertex-painter)
+
+<img src="https://user-images.githubusercontent.com/35295214/141404596-8b31d3f4-5a7b-4368-b278-049c886faac9.PNG" alt="sollumz vertex painter" width="800" />
 
 ### 3. Export
 You're all set! This is all you have to do to convert your amazing model to a drawable!
