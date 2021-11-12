@@ -53,7 +53,3 @@ Flag presets allow you to quickly set collision flags for a Bound Geometry or Bo
 * **Delete Flag Preset** deletes the selected flag preset (be careful this cannot be undone!) and **Apply Flags Preset** applies the selected flag preset to the object.
 * **Clear Collision Flags** clears all selected flags from the object.
 
-The flag presets are _not_ located in the tools panel, but instead located in the **Collision Flags** sub-panel of a Bound Geometry/GeometryBVH's object properties panel:
-
-<img src="https://i.imgur.com/XwD8rBK.gif" alt="flag presets location" width="550"/>
-
