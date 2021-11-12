@@ -46,5 +46,5 @@ If you want to change the vertex colors to a custom color you can either use ble
 ### 3. Export
 You're all set! This is all you have to do to convert your amazing model to a drawable!
 
-<img src="" alt="exported model" width="800" />
+<img src="https://user-images.githubusercontent.com/35295214/141411493-6967c209-42e3-4702-ac07-cdfc99c72d45.png" alt="exported model" width="800" />
   
