@@ -10,11 +10,11 @@ To do this, we will open the ``Sollumz Tools > Drawable Tools > Create Drawable 
 <img src="https://user-images.githubusercontent.com/35295214/141402395-2f4c06ea-89c5-4dc3-8876-ed449854b061.gif" alt="converting model" width="800" />
 
 ### 2. Converting Materials
-Sollumz will be able to automatically convert most basic shader node setups, using the **Convert Material To Shader Material** tool.
+Sollumz will be able to automatically convert most basic shader node setups.
 
 <img src="https://user-images.githubusercontent.com/35295214/141402892-ebda74ec-7a57-4dd2-aac8-8212de6990f1.PNG" alt="converted shader" width="800" />
 
-If the tool is not able to convert your setup, the materials that were applied will be deleted and replaced with "default" shaders. If you want to use these shaders you can assign the textures in the shading tab. If not, you will have to use the [Create Shader Tool](https://github.com/Skylumz/Sollumz/wiki/Tools#create-shader). Select the object, then select the material you would like to create, and finally click **Create Shader**. 
+If not, the materials that were applied will be deleted and replaced with "default" shaders. If you want to use these shaders you can assign the textures in the shading tab. If not, you will have to use the [Create Shader Tool](https://github.com/Skylumz/Sollumz/wiki/Tools#create-shader). Select the object, then select the material you would like to create, and finally click **Create Shader**. 
 
 <img src="https://user-images.githubusercontent.com/35295214/141403487-ec9c4f38-9b12-4fa9-a2ef-7b085258a6c6.gif" alt="creating a shader" width="800" />
 
