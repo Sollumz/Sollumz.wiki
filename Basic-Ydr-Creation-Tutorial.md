@@ -18,7 +18,7 @@ If not, the materials that were applied will be deleted and replaced with "defau
 
 <img src="https://user-images.githubusercontent.com/35295214/141403487-ec9c4f38-9b12-4fa9-a2ef-7b085258a6c6.gif" alt="creating a shader" width="800" />
 
-Next, go enter **Shading** tab and assign the textures you would like to use accordingly. (note: Codewalker will not import any other image file format other than **.DDS**)
+Next, go into the **Shading** tab and assign the textures you would like to use accordingly. (note: Codewalker will not import any other image file format other than **.DDS**)
 
 <img src="https://user-images.githubusercontent.com/35295214/141403876-ae60543a-57c3-4e62-ad24-04d15b61d114.gif" alt="assigning textures" width="800" />
 
