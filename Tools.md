@@ -16,7 +16,7 @@ Here you can import/export .ymap.xml files. If you have objects in the scene tha
 ### Vertex Painter
 This tool allows you to quickly paint all vertices of an object one color.
 
-<img src="https://user-images.githubusercontent.com/35295214/141408752-2ad0507d-4b94-47e6-8ba1-0601dc8dffbc.gif">
+<img src="https://user-images.githubusercontent.com/35295214/141408752-2ad0507d-4b94-47e6-8ba1-0601dc8dffbc.gif" alt="sollumz vertex painter" width="800" />
 
 ***
 
