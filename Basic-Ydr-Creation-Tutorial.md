@@ -28,7 +28,7 @@ To edit the shaders parameters go into the material properties tab and open the 
 <img src="https://user-images.githubusercontent.com/35295214/141404080-ef713ad3-653a-4fb5-a703-32f8d0126a2f.gif" alt="editing shaders parameters" width="800" />
 
 ### 3. Apply all object properties (LOD level, LOD distances)
-You might also want to edit some other properties you can adjust the lod levels by selecting the drawable object and clicking the object properties tab and opening the sollumz menu. 
+You might also want to edit some other properties you can adjust the lod levels by selecting the drawable object and clicking the object properties tab and opening the sollumz drop down menu. 
 
 <img src="https://user-images.githubusercontent.com/35295214/141404842-a752d90a-7482-4a1a-a485-411706c051c1.PNG" alt="lod distances" width="800" />
 
