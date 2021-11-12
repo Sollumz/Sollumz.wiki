@@ -4,7 +4,7 @@ In this tutorial, we will create a YDR from this cottage model
 
 <img src="https://i.imgur.com/CcMQkv5.png" alt="cottage" width="800" />
 
-### 1. Converting the model to a [Drawable](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-composite).
+### 1. Converting the model to a [Drawable](https://github.com/Skylumz/Sollumz/wiki/Object-Types#drawable).
 To do this, we will open the ``Sollumz Tools > Static Collision Tools > Create Bounds``, select the model, and click the **Create Bound Composite** button.
  
 <img src="https://i.imgur.com/Wsuu1PV.gif" alt="converting model" width="800" />
