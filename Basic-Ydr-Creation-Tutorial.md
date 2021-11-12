@@ -41,7 +41,7 @@ You can also adjust the lod level of the object by clicking on the drawable mode
 
 If you want to change the vertex colors to a custom color you can either use blenders default [vertex color paint mode](https://www.youtube.com/watch?v=8mNk6r_bwxI) (note: the conversion tool will create a vertex color layer if one is not already on your model) If you would like to just paint all of the vertex colors a single color quickly you can also you [sollumz vertex painter](https://github.com/Skylumz/Sollumz/wiki/Tools#vertex-painter)
 
-<img src="https://user-images.githubusercontent.com/35295214/141404596-8b31d3f4-5a7b-4368-b278-049c886faac9.PNG" alt="sollumz vertex painter" width="800" />
+<img src="https://user-images.githubusercontent.com/35295214/141408659-562b1bd9-93b4-4146-9189-4aa525c6ded6.PNG" alt="sollumz vertex painter" width="800" />
 
 ### 3. Export
 You're all set! This is all you have to do to convert your amazing model to a drawable!
