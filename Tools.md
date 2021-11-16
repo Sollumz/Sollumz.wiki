@@ -55,6 +55,9 @@ Flag presets allow you to quickly set collision flags for a Bound Geometry or Bo
 * **Delete Flag Preset** deletes the selected flag preset (be careful this cannot be undone!) and **Apply Flags Preset** applies the selected flag preset to the object.
 * **Clear Collision Flags** clears all selected flags from the object.
 
+<img src="https://user-images.githubusercontent.com/46362482/142034391-5ae44b60-d81e-40e6-8572-ab43151f9a4a.gif" width="800"/>
+
+
 ***
 
 ## Sollumz Settings
