@@ -8,6 +8,11 @@ YDRs should be structured as such:
 
 ![ydr structure](https://i.imgur.com/x9uEv8y.png)
 
+### Shared folder setting
+Sollumz allows you to supply a "shared texture folder", so the plugin can search for non-embedded textures in this folder on import of a .ydr.xml file. To set the shared texture folder, navigate to ``Edit > Preferences > Add-ons > Sollumz > Shared Texture Folder``
+
+<img src="https://user-images.githubusercontent.com/46362482/141886329-f8b3bb32-7637-4cee-8cc9-9fd9384cec1c.gif" width="800"/>
+
 ## Drawable Dictionary (.ydd.xml)
 ### Importing
 Just as you would do with YDR, an embedded texture folder (of the same name as the YDR) must exist in the same directory as the YDD.
