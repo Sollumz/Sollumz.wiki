@@ -18,7 +18,7 @@ Thanks for using Sollumz!
 
 ## Installation
 
-Note: Users should always download the **latest release**—don't clone the repository. As of now, however, Sollumz is not officially released so the repository is your only option but expect bugs. Just please report the bugs you encounter, as it will help us get Sollumz stable quickly!
+Note: Users should always download the **latest release**—don't clone the repository. 
 
   1. Download the latest release, but don't unzip it!
   1. Start Blender
