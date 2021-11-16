@@ -29,11 +29,29 @@ The base of a static collision is its Bound Composite. This object will be the p
 
 ***
 
-## Import/Export Options
+## Import Options
 * **Import Directory** - Imports all Codewalker XML files the directory provided.
 
-* **Export All** - Exports all Sollumz objects in the active scene.
+![import dir](https://user-images.githubusercontent.com/35295214/141876110-dd0e6542-9093-4e4a-bab5-fa617445b4a8.PNG)
 
-* **Export Selected** - Exports selected Sollumz objects in the active scene.
+## Export Options
+### Batch Mode
+![batch mode](https://user-images.githubusercontent.com/35295214/141876795-25bde78e-3196-4406-ae2a-3586560db5d8.PNG)41
+* **OFF** - Uses [Limit To](https://github.com/Skylumz/Sollumz/wiki/Importing-and-Exporting/_edit#info-menu) options
+* **SCENE** - Exports every sollum object found in every scene. 
+* **COLLECTION** - Exports all collections (excluding content from children collections)
+* **SCENE COLLECTIONS** - Exports all collections including master (including content from children collections)
+* **ACTIVE SCENE COLLECTIONS** - Exports all active collections (including content from children collections)
 
+### Info Menu
+![info menu](https://user-images.githubusercontent.com/35295214/141875798-5a0ee726-ce52-4fdc-a284-57eca7df9860.PNG)
+* **Limit to - Selected** - Exports selected Sollumz objects in the active scene.
+* **Limit to - Active collection** - Exports selected Sollumz objects in the active scene. (dependent on batch mode being OFF)
+* **Sollum Types - Drawables** - Option to enable/disable exporting drawables.
+* **Sollum Types - Drawable Dictionarys** - Option to enable/disable exporting drawable dictionarys.
+* **Sollum Types - Bounds** - Option to enable/disable exporting bounds.
+
+### Geometry Menu
+![geo menu](https://user-images.githubusercontent.com/35295214/141875801-979ec42d-616b-4c07-8929-5f68dbbc3c77.PNG)
+* **Use Transforms** - Exports all Sollum geometries with the transforms applied
  
