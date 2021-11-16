@@ -55,9 +55,9 @@ Flag presets allow you to quickly set collision flags for a Bound Geometry or Bo
 * **Delete Flag Preset** deletes the selected flag preset (be careful this cannot be undone!) and **Apply Flags Preset** applies the selected flag preset to the object.
 * **Clear Collision Flags** clears all selected flags from the object.
 
-## Sollumz Settings
-
 ***
+
+## Sollumz Settings
 
 ### Shared Texture Folder
 Sollumz allows you to supply a "shared texture folder", so the plugin can search for non-embedded textures in this folder on import of a .ydr.xml file. To set the shared texture folder, navigate to ``Edit > Preferences > Add-ons > Sollumz > Shared Texture Folder``
