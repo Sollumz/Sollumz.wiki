@@ -1,6 +1,5 @@
 # Shader Parameters 
 * Bumpiness - Controlled by X value
-
 ## Default Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
@@ -17,6 +16,6 @@
 * gta_default.sps
 * default_noedge.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, Color Layer, UV Layer
-* PBBNCT - Position, Vertex Group, Normal, Color Layer, UV Layer
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
 * PBB - Position, Vertex Group
