@@ -1,26 +1,4 @@
-# Default Shader
-## Shader Parameters
-* Texture parameter - DiffuseSampler
-* Vector parameter - matMaterialColorScale
-* Vector parameter - HardAlphaBlend
-* Vector parameter - useTessellation
-* Vector parameter - wetnessMultiplier
-* Vector parameter - globalAnimUV1
-* Vector parameter - globalAnimUV0
-## Shader Files Supported
-* default.sps
-* cutout.sps
-* alpha.sps
-* gta_default.sps
-* default_noedge.sps
-## Vertex Layouts Supported
-### PNCT - Position, Normal, Colour0, TexCoord0
-### Required Fields
-* 1 Color Layer
-* 1 UV Layer
-### PBBNCT - Position, BlendWeights, BlendIndices, Normal, Colour0, TexCoord0
-### Required Fields
-* 1 Color Layer
-* 1 UV Layer
-### PBB - Position, BlendWeights, BlendIndices
-### Required Fields
+## Setting up the mesh
+You will have to set up your mesh differently depending on the shader you choose. Below you will find the different vertex layouts and parameters you can use for a given shader. Layouts that specify **BlendWeights** and **BlendIndices** require Vertex Groups (weights) to be present. Layouts that specify a **Color Layer #** require there to be # color layers present on the mesh. The same goes for UV Layers. For example, the **PNCT** layout requires 1 color layer and 1 UV layer and nothing else. The **PBB** layout requires just Vertex Groups and nothing else.
+
+***
