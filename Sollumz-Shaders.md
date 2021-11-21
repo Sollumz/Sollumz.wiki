@@ -16,11 +16,11 @@
 ## Vertex Layouts Supported
 ### PNCT - Position, Normal, Colour0, TexCoord0
 ### Required Fields
-*1 Color Layer
-*1 UV Layer
+* 1 Color Layer
+* 1 UV Layer
 ### PBBNCT - Position, BlendWeights, BlendIndices, Normal, Colour0, TexCoord0
 ### Required Fields
-*1 Color Layer
-*1 UV Layer
+* 1 Color Layer
+* 1 UV Layer
 ### PBB - Position, BlendWeights, BlendIndices
 ### Required Fields
