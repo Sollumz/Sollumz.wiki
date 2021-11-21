@@ -1,4 +1,4 @@
-### Shader Parameters 
+# Shader Parameters 
 * Bumpiness - Controlled by X value
 
 ## Default Shader
