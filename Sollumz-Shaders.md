@@ -1,3 +1,6 @@
+### Shader Parameters 
+* Bumpiness - Controlled by X value
+
 ## Default Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
