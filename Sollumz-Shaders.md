@@ -16,7 +16,8 @@
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
 * PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
-* PBB - Position, Vertex Group## Vehicle Mesh Shader
+* PBB - Position, Vertex Group
+## Vehicle Mesh Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -39,7 +40,8 @@
 * vehicle_mesh.sps
 ### Vertex Layouts Supported
 * PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Normal Spec Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Normal Spec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -59,7 +61,8 @@
 * normal_spec_screendooralpha.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Trees Lod Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Trees Lod Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - ShadowFalloff
@@ -71,7 +74,8 @@
 * trees_lod.sps
 ### Vertex Layouts Supported
 * PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Trees Lod2 Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Trees Lod2 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - ShadowFalloff
@@ -84,7 +88,8 @@
 * trees_lod2.sps
 ### Vertex Layouts Supported
 * PNCCTTTT - Position, Normal, 2 Color Layers, 4 UV Layers
-* PNCTTTT - Position, Normal, 1 Color Layer, 4 UV Layers## Spec Shader
+* PNCTTTT - Position, Normal, 1 Color Layer, 4 UV Layers
+## Spec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -104,7 +109,8 @@
 * gta_spec.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Decal Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
@@ -116,7 +122,8 @@
 * decal.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Ped Default Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Ped Default Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -136,7 +143,8 @@
 * ped_default_cutout.sps
 ### Vertex Layouts Supported
 * PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer
-* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer## Normal Shader
+* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
+## Normal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -158,7 +166,8 @@
 * water_decal.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Tire Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Tire Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DirtSampler
@@ -180,7 +189,8 @@
 * vehicle_tire.sps
 ### Vertex Layouts Supported
 * PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Vehicle Paint4 Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Vehicle Paint4 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -213,7 +223,8 @@
 * vehicle_paint4.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Normal Spec Detail Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Normal Spec Detail Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -231,7 +242,8 @@
 * normal_spec_detail.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Ped Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Ped Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -250,7 +262,8 @@
 * ped.sps
 ### Vertex Layouts Supported
 * PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Vehicle Paint1 Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Vehicle Paint1 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -279,7 +292,8 @@
 * vehicle_nowater.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Normal Spec Decal Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Normal Spec Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -297,7 +311,8 @@
 * normal_spec_decal.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Mesh2 Enveff Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Mesh2 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -322,7 +337,8 @@
 * vehicle_mesh2_enveff.sps
 ### Vertex Layouts Supported
 * PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
-* PBBNCTTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 3 UV Layers## Normal Decal Shader
+* PBBNCTTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Normal Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -338,7 +354,8 @@
 * normal_decal.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Default Spec Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Default Spec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
@@ -350,7 +367,8 @@
 * spec_const.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Emissive Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -364,7 +382,8 @@
 * emissive_alpha.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Interior2 Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Interior2 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -384,7 +403,8 @@
 * vehicle_interior2.sps
 ### Vertex Layouts Supported
 * PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr 2tex Blend Pxm Spm Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr 2tex Blend Pxm Spm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -420,7 +440,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_2tex_blend_pxm_spm.sps
 ### Vertex Layouts Supported
-* PNCCTTTT - Position, Normal, Tangent, 2 Color Layers, 3 UV Layers## Terrain Cb W 4lyr 2tex Blend Lod Shader
+* PNCCTTTT - Position, Normal, Tangent, 2 Color Layers, 3 UV Layers
+## Terrain Cb W 4lyr 2tex Blend Lod Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - TextureSampler_layer1
@@ -434,7 +455,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_2tex_blend_lod.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, 2 Color Layers, 2 UV Layers## Vehicle Detail2 Shader
+* PNCCTT - Position, Normal, 2 Color Layers, 2 UV Layers
+## Vehicle Detail2 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -456,7 +478,8 @@
 * vehicle_detail2.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Vehicle Shuts Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Vehicle Shuts Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -478,7 +501,8 @@
 * vehicle_shuts.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Paint3 Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Paint3 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -507,7 +531,8 @@
 * vehicle_paint3.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Vehicle Badges Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Vehicle Badges Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -531,7 +556,8 @@
 * vehicle_badges.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Default Tnt Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Default Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -545,7 +571,8 @@
 * default_tnt.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Lightsemissive Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Lightsemissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -569,7 +596,8 @@
 * vehicle_lightsemissive.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
-* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers## Cable Shader
+* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
+## Cable Shader
 ### Shader Parameters
 * Texture parameter - textureSamp
 * Vector parameter - alphaTestValue
@@ -585,7 +613,8 @@
 ### Shader Files Supported
 * cable.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Vehicle Vehglass Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Vehglass Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -608,7 +637,8 @@
 * vehicle_lights.sps
 ### Vertex Layouts Supported
 * PBBNCTTT - Position, Vertex Group, Normal, 1 Color Layer, 3 UV Layers
-* PNCTTT - Position, Normal, 1 Color Layer, 3 UV Layers## Ped Hair Spiked Shader
+* PNCTTT - Position, Normal, 1 Color Layer, 3 UV Layers
+## Ped Hair Spiked Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -633,7 +663,8 @@
 * ped_hair_spiked.sps
 ### Vertex Layouts Supported
 * PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Normal Spec Tnt Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Normal Spec Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -653,7 +684,8 @@
 * normal_spec_cutout_tnt.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Decal Pxm Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Decal Pxm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - heightSampler
@@ -672,7 +704,8 @@
 ### Shader Files Supported
 * normal_decal_pxm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Terrain Cb W 4lyr 2tex Blend Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Terrain Cb W 4lyr 2tex Blend Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -692,7 +725,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_2tex_blend.sps
 ### Vertex Layouts Supported
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Default Terrain Wet Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Default Terrain Wet Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -704,7 +738,8 @@
 ### Shader Files Supported
 * default_terrain_wet.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Vehicle Vehglass Inner Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Vehglass Inner Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -726,7 +761,8 @@
 * vehicle_vehglass_inner.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
-* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers## Vehicle Licenseplate Shader
+* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
+## Vehicle Licenseplate Shader
 ### Shader Parameters
 * Texture parameter - DamageSampler
 * Texture parameter - DirtSampler
@@ -759,7 +795,8 @@
 * vehicle_licenseplate.sps
 ### Vertex Layouts Supported
 * PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Glass Env Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Glass Env Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -776,7 +813,8 @@
 * glass_env.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Decal Pxm Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Decal Pxm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - heightSampler
@@ -797,7 +835,8 @@
 ### Shader Files Supported
 * normal_spec_decal_pxm.sps
 ### Vertex Layouts Supported
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Terrain Cb W 4lyr Lod Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Terrain Cb W 4lyr Lod Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - TextureSampler_layer1
@@ -810,7 +849,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_lod.sps
 ### Vertex Layouts Supported
-* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer## Normal Detail Shader
+* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
+## Normal Detail Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -827,7 +867,8 @@
 * normal_detail.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Dash Emissive Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Dash Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -847,7 +888,8 @@
 * vehicle_dash_emissive.sps
 ### Vertex Layouts Supported
 * PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Vehicle Emissive Opaque Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Emissive Opaque Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -870,7 +912,8 @@
 * vehicle_emissive_opaque.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Decal Tnt Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Decal Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -884,7 +927,8 @@
 * decal_tnt.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Emissivenight Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Emissivenight Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -896,7 +940,8 @@
 * emissivenight_alpha.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Dash Emissive Opaque Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Dash Emissive Opaque Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -915,7 +960,8 @@
 * vehicle_dash_emissive_opaque.sps
 ### Vertex Layouts Supported
 * PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Vehicle Decal Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -934,7 +980,8 @@
 * vehicle_decal.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Emissive Additive Uv Alpha Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Emissive Additive Uv Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -945,7 +992,8 @@
 ### Shader Files Supported
 * emissive_additive_uv_alpha.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Cloth Normal Spec Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Cloth Normal Spec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -964,7 +1012,8 @@
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Reflect Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -982,7 +1031,8 @@
 * normal_spec_reflect_alpha.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Pxm Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Pxm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - heightSampler
@@ -1002,7 +1052,8 @@
 ### Shader Files Supported
 * normal_spec_pxm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Cloth Default Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Cloth Default Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
@@ -1010,7 +1061,8 @@
 * cloth_default.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Ped Alpha Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Ped Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -1028,7 +1080,8 @@
 * ped_alpha.sps
 ### Vertex Layouts Supported
 * PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Trees Normal Spec Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Trees Normal Spec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -1049,7 +1102,8 @@
 * trees_normal_spec.sps
 ### Vertex Layouts Supported
 * PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
-* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer## Spec Tnt Shader
+* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Spec Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -1066,7 +1120,8 @@
 * cutout_spec_tnt.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Emissive Speclum Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Emissive Speclum Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -1080,7 +1135,8 @@
 * emissive_speclum.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Paint2 Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Paint2 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1106,7 +1162,8 @@
 * vehicle_paint2.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Normal Spec Detail Tnt Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Normal Spec Detail Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -1127,7 +1184,8 @@
 * normal_spec_detail_tnt.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Default Detail Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Default Detail Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -1139,7 +1197,8 @@
 * default_detail.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Paint8 Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Paint8 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1177,7 +1236,8 @@
 * vehicle_paint8.sps
 ### Vertex Layouts Supported
 * PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
-* PBBNCTTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 3 UV Layers## Terrain Cb W 4lyr Pxm Shader
+* PBBNCTTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Terrain Cb W 4lyr Pxm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -1208,7 +1268,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_pxm.sps
 ### Vertex Layouts Supported
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Decal Normal Only Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Decal Normal Only Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -1221,7 +1282,8 @@
 * decal_normal_only.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Cutout Fence Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Cutout Fence Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - HardAlphaBlend
@@ -1230,7 +1292,8 @@
 * cutout_fence.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr Pxm Spm Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr Pxm Spm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -1264,7 +1327,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_pxm_spm.sps
 ### Vertex Layouts Supported
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Grass Fur Mask Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Grass Fur Mask Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -1293,7 +1357,8 @@
 ### Shader Files Supported
 * grass_fur_mask.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Normal Tnt Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Normal Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -1312,7 +1377,8 @@
 * normal_cutout_tnt.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr Spec Pxm Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr Spec Pxm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -1343,7 +1409,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_spec_pxm.sps
 ### Vertex Layouts Supported
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Ptfx Model Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Ptfx Model Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
@@ -1355,7 +1422,8 @@
 ### Shader Files Supported
 * ptfx_model.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Grass Fur Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Grass Fur Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -1382,7 +1450,8 @@
 ### Shader Files Supported
 * grass_fur.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Interior Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Interior Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1404,7 +1473,8 @@
 * vehicle_interior.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Spec Decal Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Spec Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -1417,7 +1487,8 @@
 * spec_decal.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Paint6 Enveff Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Paint6 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1454,7 +1525,8 @@
 * vehicle_paint6_enveff.sps
 ### Vertex Layouts Supported
 * PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Ped Hair Cutout Alpha Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Ped Hair Cutout Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -1478,7 +1550,8 @@
 * ped_hair_cutout_alpha.sps
 ### Vertex Layouts Supported
 * PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Decal Dirt Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Decal Dirt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
@@ -1490,7 +1563,8 @@
 * decal_dirt.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Decal Emissive Only Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Decal Emissive Only Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -1500,7 +1574,8 @@
 * decal_emissive_only.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr 2tex Blend Pxm Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr 2tex Blend Pxm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -1533,7 +1608,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_2tex_blend_pxm.sps
 ### Vertex Layouts Supported
-* PNCCTTTT - Position, Normal, Tangent, 2 Color Layers, 3 UV Layers## Weapon Normal Spec Detail Palette Shader
+* PNCCTTTT - Position, Normal, Tangent, 2 Color Layers, 3 UV Layers
+## Weapon Normal Spec Detail Palette Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -1555,7 +1631,8 @@
 * weapon_normal_spec_detail_palette.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Cloth Spec Alpha Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Cloth Spec Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - HardAlphaBlend
@@ -1568,7 +1645,8 @@
 * cloth_spec_alpha.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Emissivestrong Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Emissivestrong Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -1582,7 +1660,8 @@
 * emissivestrong_alpha.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Track2 Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Track2 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DirtSampler
@@ -1605,7 +1684,8 @@
 * vehicle_track2.sps
 ### Vertex Layouts Supported
 * PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Ped Wrinkle Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Ped Wrinkle Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -1629,7 +1709,8 @@
 ### Shader Files Supported
 * ped_wrinkle.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Vehicle Detail Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Vehicle Detail Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1656,7 +1737,8 @@
 * vehicle_detail.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Spec Reflect Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Spec Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -1673,7 +1755,8 @@
 * spec_reflect_alpha.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Cutout Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Cutout Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1698,7 +1781,8 @@
 * vehicle_cutout.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Paint4 Enveff Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Paint4 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1733,7 +1817,8 @@
 * vehicle_paint4_enveff.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Decal Glue Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Decal Glue Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
@@ -1744,7 +1829,8 @@
 * decal_glue.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Normal Spec Decal Tnt Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Normal Spec Decal Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -1762,7 +1848,8 @@
 * normal_spec_decal_tnt.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Emissive Tnt Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Emissive Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -1776,7 +1863,8 @@
 * emissive_tnt.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Paint9 Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Paint9 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -1814,7 +1902,8 @@
 * vehicle_paint9.sps
 ### Vertex Layouts Supported
 * PBBNCTTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 3 UV Layers
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Ped Nopeddamagedecals Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Ped Nopeddamagedecals Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -1832,7 +1921,8 @@
 ### Shader Files Supported
 * ped_nopeddamagedecals.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Terrain Cb W 4lyr Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Terrain Cb W 4lyr Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -1850,7 +1940,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Glass Pv Env Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Glass Pv Env Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - DecalTint
@@ -1869,7 +1960,8 @@
 * glass_pv_env.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Decal Tnt Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Decal Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -1883,14 +1975,16 @@
 ### Shader Files Supported
 * normal_decal_tnt.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Cpv Only Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Cpv Only Shader
 ### Shader Parameters
 * Vector parameter - useTessellation
 ### Shader Files Supported
 * cpv_only.sps
 ### Vertex Layouts Supported
 * PNC - Position, Normal, 1 Color Layer
-* PBBNC - Position, Vertex Group, Normal, 1 Color Layer## Ped Decal Shader
+* PBBNC - Position, Vertex Group, Normal, 1 Color Layer
+## Ped Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -1908,7 +2002,8 @@
 ### Shader Files Supported
 * ped_decal.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Emissive Clip Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Emissive Clip Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -1920,7 +2015,8 @@
 ### Shader Files Supported
 * emissive_clip.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Default Um Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Default Um Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -1933,13 +2029,15 @@
 * default_um.sps
 ### Vertex Layouts Supported
 * PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
-* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer## Minimap Shader
+* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer
+## Minimap Shader
 ### Shader Parameters
 * Vector parameter - useTessellation
 ### Shader Files Supported
 * minimap.sps
 ### Vertex Layouts Supported
-* PC - Position, 1 Color Layer## Glass Normal Spec Reflect Shader
+* PC - Position, 1 Color Layer
+## Glass Normal Spec Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -1956,14 +2054,16 @@
 * glass_normal_spec_reflect.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Distance Map Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Distance Map Shader
 ### Shader Parameters
 * Texture parameter - distanceMapSampler
 * Vector parameter - fillColor
 ### Shader Files Supported
 * distance_map.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Blurredrotor Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Blurredrotor Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -1977,7 +2077,8 @@
 * vehicle_blurredrotor.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
-* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers## Glass Shader
+* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
+## Glass Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -1992,7 +2093,8 @@
 * glass.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Cutout Fence Normal Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Cutout Fence Normal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -2006,7 +2108,8 @@
 * cutout_fence_normal.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Ped Emissive Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Ped Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -2026,7 +2129,8 @@
 * ped_emissive.sps
 ### Vertex Layouts Supported
 * PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Normal Terrain Wet Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Normal Terrain Wet Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -2042,7 +2146,8 @@
 ### Shader Files Supported
 * normal_terrain_wet.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Decal Detail Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Decal Detail Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -2058,7 +2163,8 @@
 ### Shader Files Supported
 * normal_spec_decal_detail.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Cloth Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Cloth Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2083,7 +2189,8 @@
 * vehicle_cloth.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Um Tnt Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Um Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -2100,7 +2207,8 @@
 * normal_um_tnt.sps
 ### Vertex Layouts Supported
 * PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Vehicle Basic Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Vehicle Basic Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2125,7 +2233,8 @@
 * vehicle_basic.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Trees Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Trees Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - ShadowFalloff
@@ -2139,7 +2248,8 @@
 * trees.sps
 ### Vertex Layouts Supported
 * PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
-* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer## Emissive Additive Alpha Shader
+* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer
+## Emissive Additive Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -2148,7 +2258,8 @@
 ### Shader Files Supported
 * emissive_additive_alpha.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Glass Breakable Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Glass Breakable Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -2171,7 +2282,8 @@
 * glass_breakable.sps
 * glass_breakable_screendooralpha.sps
 ### Vertex Layouts Supported
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Trees Normal Diffspec Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Trees Normal Diffspec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -2191,7 +2303,8 @@
 ### Shader Files Supported
 * trees_normal_diffspec.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Vehicle Track Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Vehicle Track Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DirtSampler
@@ -2214,7 +2327,8 @@
 * vehicle_track.sps
 ### Vertex Layouts Supported
 * PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Ped Enveff Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Ped Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -2234,7 +2348,8 @@
 * ped_enveff.sps
 ### Vertex Layouts Supported
 * PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Water Terrainfoam Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Water Terrainfoam Shader
 ### Shader Parameters
 * Texture parameter - FoamSampler
 * Vector parameter - HeightOpacity
@@ -2244,7 +2359,8 @@
 ### Shader Files Supported
 * water_terrainfoam.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Generic Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Generic Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2269,7 +2385,8 @@
 * vehicle_generic.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Track Ammo Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Track Ammo Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DirtSampler
@@ -2292,7 +2409,8 @@
 * vehicle_track_ammo.sps
 ### Vertex Layouts Supported
 * PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Ped Default Mp Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Ped Default Mp Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -2310,7 +2428,8 @@
 ### Shader Files Supported
 * ped_default_mp.sps
 ### Vertex Layouts Supported
-* PBBNCCTT - Position, Vertex Group, Normal, 2 Color Layers, 2 UV Layers## Grass Shader
+* PBBNCCTT - Position, Vertex Group, Normal, 2 Color Layers, 2 UV Layers
+## Grass Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureGrassSampler
@@ -2346,7 +2465,8 @@
 ### Shader Files Supported
 * grass.sps
 ### Vertex Layouts Supported
-* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer## Vehicle Track Emissive Shader
+* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
+## Vehicle Track Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DirtSampler
@@ -2370,7 +2490,8 @@
 * vehicle_track_emissive.sps
 ### Vertex Layouts Supported
 * PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Glass Spec Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Glass Spec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -2383,7 +2504,8 @@
 * glass_spec.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Paint5 Enveff Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Paint5 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2418,7 +2540,8 @@
 * vehicle_paint5_enveff.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
-* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers## Ped Wrinkle Enveff Shader
+* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
+## Ped Wrinkle Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -2443,7 +2566,8 @@
 ### Shader Files Supported
 * ped_wrinkle_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Weapon Normal Spec Detail Tnt Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Weapon Normal Spec Detail Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -2464,7 +2588,8 @@
 ### Shader Files Supported
 * weapon_normal_spec_detail_tnt.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Glass Pv Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Glass Pv Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - DecalTint
@@ -2482,7 +2607,8 @@
 ### Shader Files Supported
 * glass_pv.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr Spec Int Pxm Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr Spec Int Pxm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -2513,7 +2639,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_spec_int_pxm.sps
 ### Vertex Layouts Supported
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Glass Emissive Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Glass Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -2532,7 +2659,8 @@
 * glass_emissive_alpha.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Weapon Normal Spec Alpha Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Weapon Normal Spec Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -2548,7 +2676,8 @@
 * weapon_normal_spec_alpha.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Pxm Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Pxm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - heightSampler
@@ -2568,7 +2697,8 @@
 ### Shader Files Supported
 * normal_pxm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Water Fountain Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Water Fountain Shader
 ### Shader Parameters
 * Vector parameter - FogColor
 * Vector parameter - SpecularFalloff
@@ -2578,7 +2708,8 @@
 ### Shader Files Supported
 * water_fountain.sps
 ### Vertex Layouts Supported
-* PT - Position, 1 UV Layer## Reflect Shader
+* PT - Position, 1 UV Layer
+## Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - EnvironmentSampler
@@ -2590,7 +2721,8 @@
 * gta_reflect_alpha.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Normal Reflect Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Normal Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -2605,7 +2737,8 @@
 * normal_reflect_screendooralpha.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr Spec Int Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr Spec Int Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -2623,7 +2756,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_spec_int.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Ped Wrinkle Cs Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Ped Wrinkle Cs Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -2649,7 +2783,8 @@
 ### Shader Files Supported
 * ped_wrinkle_cs.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Grass Batch Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Grass Batch Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - gLodFadeTileScale
@@ -2684,7 +2819,8 @@
 ### Shader Files Supported
 * grass_batch.sps
 ### Vertex Layouts Supported
-* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer## Emissivenight Geomnightonly Shader
+* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
+## Emissivenight Geomnightonly Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -2694,7 +2830,8 @@
 ### Shader Files Supported
 * emissivenight_geomnightonly.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Ped Decal Decoration Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Ped Decal Decoration Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -2712,7 +2849,8 @@
 ### Shader Files Supported
 * ped_decal_decoration.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Vehicle Paint6 Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Vehicle Paint6 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2746,7 +2884,8 @@
 ### Shader Files Supported
 * vehicle_paint6.sps
 ### Vertex Layouts Supported
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Water Riverlod Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Water Riverlod Shader
 ### Shader Parameters
 * Texture parameter - FlowSampler
 * Texture parameter - FogSampler
@@ -2758,7 +2897,8 @@
 ### Shader Files Supported
 * water_riverlod.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Normal Um Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Normal Um Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -2775,7 +2915,8 @@
 * normal_cutout_um.sps
 ### Vertex Layouts Supported
 * PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
-* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer## Vehicle Decal2 Shader
+* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Vehicle Decal2 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2799,7 +2940,8 @@
 ### Shader Files Supported
 * vehicle_decal2.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Weapon Emissivestrong Alpha Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Weapon Emissivestrong Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -2810,7 +2952,8 @@
 ### Shader Files Supported
 * weapon_emissivestrong_alpha.sps
 ### Vertex Layouts Supported
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Water Shallow Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Water Shallow Shader
 ### Shader Parameters
 * Texture parameter - FlowSampler
 * Texture parameter - FogSampler
@@ -2822,7 +2965,8 @@
 ### Shader Files Supported
 * water_shallow.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Vehicle Paint1 Enveff Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Paint1 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2850,7 +2994,8 @@
 ### Shader Files Supported
 * vehicle_paint1_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Terrain Cb W 4lyr 2tex Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Terrain Cb W 4lyr 2tex Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -2868,7 +3013,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_2tex.sps
 ### Vertex Layouts Supported
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Trees Shadow Proxy Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Trees Shadow Proxy Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - ShadowFalloff
@@ -2881,7 +3027,8 @@
 ### Shader Files Supported
 * trees_shadow_proxy.sps
 ### Vertex Layouts Supported
-* PCT - Position, 1 Color Layer, 1 UV Layer## Vehicle Mesh Enveff Shader
+* PCT - Position, 1 Color Layer, 1 UV Layer
+## Vehicle Mesh Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -2905,7 +3052,8 @@
 ### Shader Files Supported
 * vehicle_mesh_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Ped Default Enveff Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Ped Default Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -2924,21 +3072,24 @@
 ### Shader Files Supported
 * ped_default_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer## Water Riverfoam Shader
+* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer
+## Water Riverfoam Shader
 ### Shader Parameters
 * Texture parameter - FoamSampler
 * Vector parameter - RippleSpeed
 ### Shader Files Supported
 * water_riverfoam.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Albedo Alpha Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Albedo Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
 ### Shader Files Supported
 * albedo_alpha.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Decal Shadow Only Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Decal Shadow Only Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -2946,7 +3097,8 @@
 ### Shader Files Supported
 * decal_shadow_only.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Radar Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Radar Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - clippingPlane
@@ -2955,7 +3107,8 @@
 * radar.sps
 * gta_radar.sps
 ### Vertex Layouts Supported
-* PCTT - Position, 1 Color Layer, 2 UV Layers## Trees Tnt Shader
+* PCTT - Position, 1 Color Layer, 2 UV Layers
+## Trees Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -2970,7 +3123,8 @@
 ### Shader Files Supported
 * trees_tnt.sps
 ### Vertex Layouts Supported
-* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer## Weapon Normal Spec Palette Shader
+* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
+## Weapon Normal Spec Palette Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DiffuseExtraSampler
@@ -2990,7 +3144,8 @@
 ### Shader Files Supported
 * weapon_normal_spec_palette.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Trees Normal Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Trees Normal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3005,7 +3160,8 @@
 ### Shader Files Supported
 * trees_normal.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Decal Spec Only Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Decal Spec Only Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -3018,7 +3174,8 @@
 * decal_spec_only.sps
 ### Vertex Layouts Supported
 * PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Mirror Default Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Mirror Default Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -3029,7 +3186,8 @@
 ### Shader Files Supported
 * mirror_default.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Ped Palette Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Ped Palette Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -3047,7 +3205,8 @@
 ### Shader Files Supported
 * ped_palette.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Normal Spec Decal Nopuddle Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Normal Spec Decal Nopuddle Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3062,7 +3221,8 @@
 ### Shader Files Supported
 * normal_spec_decal_nopuddle.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Emissive Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3079,7 +3239,8 @@
 * normal_spec_emissive.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Um Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Um Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3095,7 +3256,8 @@
 ### Shader Files Supported
 * normal_spec_um.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Decal Emissivenight Only Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Decal Emissivenight Only Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -3104,7 +3266,8 @@
 ### Shader Files Supported
 * decal_emissivenight_only.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Ped Default Palette Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Ped Default Palette Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -3122,7 +3285,8 @@
 ### Shader Files Supported
 * ped_default_palette.sps
 ### Vertex Layouts Supported
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Water River Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Water River Shader
 ### Shader Parameters
 * Texture parameter - FlowSampler
 * Texture parameter - FogSampler
@@ -3134,7 +3298,8 @@
 ### Shader Files Supported
 * water_river.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Weapon Normal Spec Tnt Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Weapon Normal Spec Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -3154,14 +3319,16 @@
 * weapon_normal_spec_tnt.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Cutout Hard Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Cutout Hard Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - useTessellation
 ### Shader Files Supported
 * cutout_hard.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Normal Spec Pxm Tnt Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Normal Spec Pxm Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -3184,7 +3351,8 @@
 * normal_spec_pxm_tnt.sps
 * normal_spec_tnt_pxm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Terrain Cb W 4lyr Cm Tnt Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Terrain Cb W 4lyr Cm Tnt Shader
 ### Shader Parameters
 * Texture parameter - TintPaletteSampler
 * Texture parameter - TextureSampler_layer0
@@ -3205,7 +3373,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_cm_tnt.sps
 ### Vertex Layouts Supported
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Vehicle Emissive Alpha Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Vehicle Emissive Alpha Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -3228,7 +3397,8 @@
 * vehicle_emissive_alpha.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Mirror Decal Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Mirror Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3242,7 +3412,8 @@
 ### Shader Files Supported
 * mirror_decal.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Track2 Emissive Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Track2 Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DirtSampler
@@ -3266,7 +3437,8 @@
 * vehicle_track2_emissive.sps
 ### Vertex Layouts Supported
 * PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Ped Cloth Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Ped Cloth Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -3284,7 +3456,8 @@
 ### Shader Files Supported
 * ped_cloth.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Normal Cubemap Reflect Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Normal Cubemap Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3295,7 +3468,8 @@
 ### Shader Files Supported
 * normal_cubemap_reflect.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Cubemap Reflect Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Cubemap Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3312,7 +3486,8 @@
 * normal_spec_cubemap_reflect.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Glass Reflect Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Glass Reflect Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - EnvironmentSampler
@@ -3324,7 +3499,8 @@
 ### Shader Files Supported
 * glass_reflect.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Spec Twiddle Tnt Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Spec Twiddle Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -3339,7 +3515,8 @@
 ### Shader Files Supported
 * spec_twiddle_tnt.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Normal Diffspec Detail Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Normal Diffspec Detail Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -3356,7 +3533,8 @@
 ### Shader Files Supported
 * normal_diffspec_detail.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Weapon Normal Spec Cutout Palette Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Weapon Normal Spec Cutout Palette Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DiffuseExtraSampler
@@ -3376,7 +3554,8 @@
 ### Shader Files Supported
 * weapon_normal_spec_cutout_palette.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr Spec Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr Spec Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -3394,7 +3573,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_spec.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Ped Fur Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Ped Fur Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -3422,7 +3602,8 @@
 ### Shader Files Supported
 * ped_fur.sps
 ### Vertex Layouts Supported
-* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer## Clouds Fast Shader
+* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Clouds Fast Shader
 ### Shader Parameters
 * Texture parameter - DensitySampler
 * Texture parameter - normalSampler
@@ -3454,7 +3635,8 @@
 ### Shader Files Supported
 * clouds_fast.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Diffspec Detail Dpm Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Diffspec Detail Dpm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -3476,7 +3658,8 @@
 ### Shader Files Supported
 * normal_diffspec_detail_dpm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Vehicle Paint3 Enveff Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Vehicle Paint3 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -3507,7 +3690,8 @@
 ### Shader Files Supported
 * vehicle_paint3_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Trees Normal Spec Tnt Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Trees Normal Spec Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -3529,7 +3713,8 @@
 ### Shader Files Supported
 * trees_normal_spec_tnt.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Clouds Animsoft Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Clouds Animsoft Shader
 ### Shader Parameters
 * Texture parameter - DensitySampler
 * Texture parameter - normalSampler
@@ -3571,7 +3756,8 @@
 ### Shader Files Supported
 * clouds_animsoft.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Decal Amb Only Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Decal Amb Only Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -3580,7 +3766,8 @@
 ### Shader Files Supported
 * decal_amb_only.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Normal Diffspec Detail Dpm Tnt Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Normal Diffspec Detail Dpm Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -3604,7 +3791,8 @@
 ### Shader Files Supported
 * normal_diffspec_detail_dpm_tnt.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Water Riverocean Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Water Riverocean Shader
 ### Shader Parameters
 * Texture parameter - FogSampler
 * Vector parameter - SpecularFalloff
@@ -3614,7 +3802,8 @@
 ### Shader Files Supported
 * water_riverocean.sps
 ### Vertex Layouts Supported
-* PCT - Position, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr Cm Pxm Shader
+* PCT - Position, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr Cm Pxm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -3646,7 +3835,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_cm_pxm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Vehicle Paint2 Enveff Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Vehicle Paint2 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -3674,7 +3864,8 @@
 ### Shader Files Supported
 * vehicle_paint2_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Vehicle Blurredrotor Emissive Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Blurredrotor Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -3690,7 +3881,8 @@
 * vehicle_blurredrotor_emissive.sps
 ### Vertex Layouts Supported
 * PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
-* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers## Terrain Cb W 4lyr Cm Pxm Tnt Shader
+* PNCTT - Position, Normal, 1 Color Layer, 2 UV Layers
+## Terrain Cb W 4lyr Cm Pxm Tnt Shader
 ### Shader Parameters
 * Texture parameter - TintPaletteSampler
 * Texture parameter - TextureSampler_layer0
@@ -3724,7 +3916,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_cm_pxm_tnt.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Water Rivershallow Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Water Rivershallow Shader
 ### Shader Parameters
 * Texture parameter - FlowSampler
 * Texture parameter - FogSampler
@@ -3736,7 +3929,8 @@
 ### Shader Files Supported
 * water_rivershallow.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Vehicle Paint7 Enveff Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Vehicle Paint7 Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -3768,7 +3962,8 @@
 ### Shader Files Supported
 * vehicle_paint7_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Terrain Cb W 4lyr 2tex Pxm Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Terrain Cb W 4lyr 2tex Pxm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -3799,7 +3994,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_2tex_pxm.sps
 ### Vertex Layouts Supported
-* PNCCTTTT - Position, Normal, Tangent, 2 Color Layers, 3 UV Layers## Ped Wrinkle Cloth Shader
+* PNCCTTTT - Position, Normal, Tangent, 2 Color Layers, 3 UV Layers
+## Ped Wrinkle Cloth Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -3823,7 +4019,8 @@
 ### Shader Files Supported
 * ped_wrinkle_cloth.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Normal Spec Reflect Decal Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Normal Spec Reflect Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3840,7 +4037,8 @@
 * normal_spec_reflect_decal.sps
 ### Vertex Layouts Supported
 * PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Parallax Specmap Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Parallax Specmap Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3855,7 +4053,8 @@
 ### Shader Files Supported
 * parallax_specmap.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Detail Dpm Tnt Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Detail Dpm Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -3879,7 +4078,8 @@
 ### Shader Files Supported
 * normal_spec_detail_dpm_tnt.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Ped Wrinkle Cloth Enveff Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Ped Wrinkle Cloth Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -3904,7 +4104,8 @@
 ### Shader Files Supported
 * ped_wrinkle_cloth_enveff.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Water Poolenv Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Water Poolenv Shader
 ### Shader Parameters
 * Vector parameter - FogColor
 * Vector parameter - SpecularFalloff
@@ -3914,7 +4115,8 @@
 ### Shader Files Supported
 * water_poolenv.sps
 ### Vertex Layouts Supported
-* PT - Position, 1 UV Layer## Normal Spec Reflect Emissivenight Shader
+* PT - Position, 1 UV Layer
+## Normal Spec Reflect Emissivenight Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -3930,7 +4132,8 @@
 * normal_spec_reflect_emissivenight.sps
 * normal_spec_reflect_emissivenight_alpha.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Trees Lod Tnt Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Trees Lod Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -3943,7 +4146,8 @@
 ### Shader Files Supported
 * trees_lod_tnt.sps
 ### Vertex Layouts Supported
-* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer## Decal Diff Only Um Shader
+* PNCCT - Position, Normal, 2 Color Layers, 1 UV Layer
+## Decal Diff Only Um Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Vector parameter - matMaterialColorScale
@@ -3955,7 +4159,8 @@
 * decal_diff_only_um.sps
 ### Vertex Layouts Supported
 * PCCT - Position, 2 Color Layers, 1 UV Layer
-* PBBCCT - Position, Vertex Group, 2 Color Layers, 1 UV Layer## Vehicle Paint7 Shader
+* PBBCCT - Position, Vertex Group, 2 Color Layers, 1 UV Layer
+## Vehicle Paint7 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -3984,7 +4189,8 @@
 ### Shader Files Supported
 * vehicle_paint7.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Vehicle Paint4 Emissive Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Vehicle Paint4 Emissive Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -4017,7 +4223,8 @@
 ### Shader Files Supported
 * vehicle_paint4_emissive.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Normal Pxm Tnt Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Normal Pxm Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4038,7 +4245,8 @@
 * normal_pxm_tnt.sps
 * normal_tnt_pxm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Blend 2lyr Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Blend 2lyr Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -4052,7 +4260,8 @@
 * blend_2lyr.sps
 ### Vertex Layouts Supported
 * PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
-* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers## Trees Normal Diffspec Tnt Shader
+* PBBNCTTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Trees Normal Diffspec Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4074,7 +4283,8 @@
 ### Shader Files Supported
 * trees_normal_diffspec_tnt.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Ped Default Cloth Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Ped Default Cloth Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -4092,7 +4302,8 @@
 ### Shader Files Supported
 * ped_default_cloth.sps
 ### Vertex Layouts Supported
-* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer## Mirror Crack Shader
+* PBBNCCT - Position, Vertex Group, Normal, 2 Color Layers, 1 UV Layer
+## Mirror Crack Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - gMirrorCrackSampler
@@ -4105,7 +4316,8 @@
 ### Shader Files Supported
 * mirror_crack.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Glass Displacement Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Glass Displacement Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -4122,7 +4334,8 @@
 ### Shader Files Supported
 * glass_displacement.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Spec Detail Dpm Vertdecal Tnt Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Spec Detail Dpm Vertdecal Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4147,7 +4360,8 @@
 ### Shader Files Supported
 * normal_spec_detail_dpm_vertdecal_tnt.sps
 ### Vertex Layouts Supported
-* PNCTTTTT - Position, Normal, Tangent, 1 Color Layer, 4 UV Layers## Cloth Normal Spec Tnt Shader
+* PNCTTTTT - Position, Normal, Tangent, 1 Color Layer, 4 UV Layers
+## Cloth Normal Spec Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4164,7 +4378,8 @@
 ### Shader Files Supported
 * cloth_normal_spec_tnt.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Diffspec Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Diffspec Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -4180,7 +4395,8 @@
 ### Shader Files Supported
 * normal_diffspec.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Glass Emissivenight Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Glass Emissivenight Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -4196,7 +4412,8 @@
 * glass_emissivenight.sps
 * glass_emissivenight_alpha.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Decal Pxm Tnt Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Decal Pxm Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4214,7 +4431,8 @@
 ### Shader Files Supported
 * normal_decal_pxm_tnt.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Normal Spec Dpm Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Normal Spec Dpm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - heightSampler
@@ -4234,7 +4452,8 @@
 ### Shader Files Supported
 * normal_spec_dpm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Weapon Emissive Tnt Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Weapon Emissive Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4246,7 +4465,8 @@
 ### Shader Files Supported
 * weapon_emissive_tnt.sps
 ### Vertex Layouts Supported
-* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer## Clouds Anim Shader
+* PBBNCT - Position, Vertex Group, Normal, 1 Color Layer, 1 UV Layer
+## Clouds Anim Shader
 ### Shader Parameters
 * Texture parameter - DensitySampler
 * Texture parameter - normalSampler
@@ -4288,7 +4508,8 @@
 ### Shader Files Supported
 * clouds_anim.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Vehicle Paint3 Lvr Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Vehicle Paint3 Lvr Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -4316,7 +4537,8 @@
 ### Shader Files Supported
 * vehicle_paint3_lvr.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers## Normal Spec Detail Dpm Shader
+* PBBNCTT - Position, Vertex Group, Normal, 1 Color Layer, 2 UV Layers
+## Normal Spec Detail Dpm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -4338,7 +4560,8 @@
 ### Shader Files Supported
 * normal_spec_detail_dpm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Normal Spec Batch Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Normal Spec Batch Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -4359,7 +4582,8 @@
 ### Shader Files Supported
 * normal_spec_batch.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Ped Decal Exp Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Ped Decal Exp Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -4376,7 +4600,8 @@
 ### Shader Files Supported
 * ped_decal_expensive.sps
 ### Vertex Layouts Supported
-* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers## Clouds Altitude Shader
+* PBBNCCTTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Clouds Altitude Shader
 ### Shader Parameters
 * Texture parameter - DensitySampler
 * Texture parameter - normalSampler
@@ -4418,7 +4643,8 @@
 ### Shader Files Supported
 * clouds_altitude.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Spec Reflect Decal Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Spec Reflect Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - SpecSampler
@@ -4432,7 +4658,8 @@
 ### Shader Files Supported
 * spec_reflect_decal.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Terrain Cb W 4lyr Cm Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Terrain Cb W 4lyr Cm Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -4451,7 +4678,8 @@
 ### Shader Files Supported
 * terrain_cb_w_4lyr_cm.sps
 ### Vertex Layouts Supported
-* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers## Parallax Shader
+* PNCTTT - Position, Normal, Tangent, 1 Color Layer, 2 UV Layers
+## Parallax Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -4464,7 +4692,8 @@
 ### Shader Files Supported
 * parallax.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Diffspec Detail Tnt Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Diffspec Detail Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4484,7 +4713,8 @@
 ### Shader Files Supported
 * normal_diffspec_detail_tnt.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Detail Dpm Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Detail Dpm Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DetailSampler
@@ -4504,7 +4734,8 @@
 ### Shader Files Supported
 * normal_detail_dpm.sps
 ### Vertex Layouts Supported
-* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers## Vehicle Cloth2 Shader
+* PNCTTTT - Position, Normal, Tangent, 1 Color Layer, 3 UV Layers
+## Vehicle Cloth2 Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - DamageSampler
@@ -4531,7 +4762,8 @@
 ### Shader Files Supported
 * vehicle_cloth2.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Normal Diffspec Tnt Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Normal Diffspec Tnt Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TintPaletteSampler
@@ -4549,7 +4781,8 @@
 ### Shader Files Supported
 * normal_diffspec_tnt.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Reflect Decal Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Reflect Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - EnvironmentSampler
@@ -4558,7 +4791,8 @@
 ### Shader Files Supported
 * reflect_decal.sps
 ### Vertex Layouts Supported
-* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer## Clouds Soft Shader
+* PNCT - Position, Normal, 1 Color Layer, 1 UV Layer
+## Clouds Soft Shader
 ### Shader Parameters
 * Texture parameter - DensitySampler
 * Texture parameter - normalSampler
@@ -4593,7 +4827,8 @@
 ### Shader Files Supported
 * clouds_soft.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Ped Decal Nodiff Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Ped Decal Nodiff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
@@ -4610,7 +4845,8 @@
 ### Shader Files Supported
 * ped_decal_nodiff.sps
 ### Vertex Layouts Supported
-* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer## Terrain Cb 4lyr 2tex Shader
+* PBBNCCTT - Position, Vertex Group, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Terrain Cb 4lyr 2tex Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -4628,7 +4864,8 @@
 ### Shader Files Supported
 * terrain_cb_4lyr_2tex.sps
 ### Vertex Layouts Supported
-* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers## Normal Spec Wrinkle Shader
+* PNCCTTT - Position, Normal, Tangent, 2 Color Layers, 2 UV Layers
+## Normal Spec Wrinkle Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - WrinkleMaskSampler_0
@@ -4653,7 +4890,8 @@
 ### Shader Files Supported
 * normal_spec_wrinkle.sps
 ### Vertex Layouts Supported
-* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer## Sky System Shader
+* PBBNCTT - Position, Vertex Group, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Sky System Shader
 ### Shader Parameters
 * Texture parameter - NoiseSampler
 * Texture parameter - perlinSampler
@@ -4704,7 +4942,8 @@
 ### Shader Files Supported
 * sky_system.sps
 ### Vertex Layouts Supported
-* PTT - Position, 2 UV Layers## Clouds Fog Shader
+* PTT - Position, 2 UV Layers
+## Clouds Fog Shader
 ### Shader Parameters
 * Texture parameter - DensitySampler
 * Texture parameter - normalSampler
@@ -4738,7 +4977,8 @@
 ### Shader Files Supported
 * clouds_fog.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Terrain Cb 4lyr Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Terrain Cb 4lyr Shader
 ### Shader Parameters
 * Texture parameter - TextureSampler_layer0
 * Texture parameter - BumpSampler_layer0
@@ -4756,7 +4996,8 @@
 ### Shader Files Supported
 * terrain_cb_4lyr.sps
 ### Vertex Layouts Supported
-* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer## Normal Reflect Decal Shader
+* PNCCTT - Position, Normal, Tangent, 2 Color Layers, 1 UV Layer
+## Normal Reflect Decal Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - BumpSampler
@@ -4767,7 +5008,8 @@
 ### Shader Files Supported
 * normal_reflect_decal.sps
 ### Vertex Layouts Supported
-* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer## Ped Cloth Enveff Shader
+* PNCTT - Position, Normal, Tangent, 1 Color Layer, 1 UV Layer
+## Ped Cloth Enveff Shader
 ### Shader Parameters
 * Texture parameter - DiffuseSampler
 * Texture parameter - TextureSamplerDiffPal
