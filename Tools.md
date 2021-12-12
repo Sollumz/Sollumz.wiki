@@ -63,6 +63,6 @@ Flag presets allow you to quickly set collision flags for a Bound Geometry or Bo
 ## Sollumz Settings
 
 ### Shared Texture Folder
-Sollumz allows you to supply a "shared texture folder", so the plugin can search for non-embedded textures in this folder on import of a .ydr.xml file. To set the shared texture folder, navigate to ``Edit > Preferences > Add-ons > Sollumz > Shared Texture Folder (note: this does read child directories too, so you can make sub folders underneath the main folder to separate your textures.)``
+Sollumz allows you to supply a "shared texture folder", so the plugin can search for non-embedded textures in this folder on import of a .ydr.xml file. To set the shared texture folder, navigate to ``Edit > Preferences > Add-ons > Sollumz > Shared Texture Folder`` (note: this does read child directories too, so you can make sub folders underneath the main folder to separate your textures.)
 
 <img src="https://user-images.githubusercontent.com/46362482/141886329-f8b3bb32-7637-4cee-8cc9-9fd9384cec1c.gif" width="800"/>
