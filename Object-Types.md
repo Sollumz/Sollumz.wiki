@@ -46,4 +46,4 @@ Drawable Dictionary objects allow for grouping multiple Drawables.
 
 ## Fragments (.yft.xml)
 ### Fragment
-Fragment objects can contain Drawables, Static Collisions, and physics properties. Fragments can also contain glass windows and shatter maps.
+Fragment objects can contain Drawables, Static Collisions, and physics properties. Fragments can also contain glass windows and shatter maps. These files are usually used for vehicles, breakable objects, and props.
