@@ -20,7 +20,7 @@ A Bound Polygon containing mesh data. Must be parented to a Bound Geometry.
 In the .ybn.xml file format there are Box, Sphere, Cylinder, Capsule, and Triangle Bound Polygon types. However, in Sollumz we change Bound Polygon Triangle to Bound Polygon Mesh so that you don't have to have thousands of separate objects containing only single triangles like a mad man. So, if you want a mesh as a collision you would want to use a Bound Polygon Mesh.
 
 ### Bound Cloth
-**TODO** (If you know how tf this bound type works please message us on discord)
+**TODO**
 
 ### Collision Material
 Collision materials define how a particular collision will behave in-game. These can only be applied to Bound Shapes and Bound Polygons. All bounds except for Bound Polygon Mesh can only have one collision material. 
