@@ -29,7 +29,7 @@ Collision materials define how a particular collision will behave in-game. These
 
 ## Drawables (.ydr.xml)
 ### Drawable
-The Drawable is the base object for a .ydr.xml-based object and all Drawable-related objects are parented to this object.
+The Drawable is the base object for a .ydr.xml and all Drawable-related objects are parented to this object.
  
 ### Drawable Model
 Drawable Models are parented to a Drawable object and can contain Geometry objects.
