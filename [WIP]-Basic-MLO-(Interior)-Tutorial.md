@@ -64,4 +64,18 @@ One thing the ybn tutorial does not mention is room IDs. When assigning material
 
 <img src="https://user-images.githubusercontent.com/46362482/146684708-5012e17f-4669-419b-b71b-9670dfeb4f83.png" width="400" />
 
-You will end up having one room with ID 0 which is the "limbo" room (represents the outside of the MLO). So the room IDs for the materials should not be 0. 
+You will end up having one room with ID 0 which is the "limbo" room (represents the outside of the MLO). So the room IDs for the materials should not be 0.
+
+## Ytyp Creation
+
+We now have everything we need to create a ytyp for the MLO. Open the ``Sollumz Tools > Archetype Definition`` panel and click ``Create YTYP``.
+ 
+<img src="https://user-images.githubusercontent.com/46362482/146684930-bea4af9e-b2ef-4ee2-9210-fdbf3794d91a.png" width="400" />
+
+Rename it to whatever you want, but it should stay consistent with the rest of the files. I named mine "mlo_test". 
+
+Next, we will need to create an Archetype that defines our shell. 
+
+<img src="https://user-images.githubusercontent.com/46362482/146685099-4ee3dbf5-a476-4a8f-8c1c-3853ec4a1bdb.gif" width="800" />
+
+Then, we will need to create an Archetype that defines the MLO instance. Repeat the same process as you did for the shell, but select "MLO" from the dropdown and select your interior collision.
