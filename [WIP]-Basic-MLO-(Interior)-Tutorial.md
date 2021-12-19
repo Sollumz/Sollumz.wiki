@@ -29,5 +29,20 @@ Finally, you will want to obtain the ymap. Switch back to entity mode and select
 
 ## 2. Modifying the files
 
-You will need to cut out the windows and doors for the exterior and collisions. Create a new Blender file and import the ydr and ybn. You will notice that the collisions are located far off in the distance which is expected as they are _world_ collisions meaning they are positioned in [world space](https://bladecast.pro/blog/local-vs-world-space-why-two). To teleport to the collision, select any of the [GeometryBVH](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-geometrybound-geometry-bvh) objects or Bound Polygons and press the Numpad "." key. You may also notice that the [Bound Composite](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-composite) is located at``0,0,0``, far away from the rest of the collisions. To fix this you can run the [Center Composite tool](https://github.com/Skylumz/Sollumz/wiki/Tools#center-composite), which will make the composite easier to work with, but not affect export. 
+You will need to cut out the windows and doors for the exterior and collisions. Create a new Blender file and import the ydr and ybn. You will notice that the collisions are located far off in the distance which is expected as they are _world_ collisions meaning they are positioned in [world space](https://bladecast.pro/blog/local-vs-world-space-why-two). To teleport to the collision, select any of the [GeometryBVH](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-geometrybound-geometry-bvh) objects or Bound Polygons and press the Numpad "." key. 
 
+<img src="https://user-images.githubusercontent.com/46362482/146681356-c97fc332-6f0b-49b6-8089-ebf4b9231020.gif" width="800" />
+
+You may also notice that the [Bound Composite](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-composite) is located at ``0,0,0``, far away from the rest of the collisions. To fix this you can run the [Center Composite tool](https://github.com/Skylumz/Sollumz/wiki/Tools#center-composite), which will center the composite empty to the rest of the collision objects without affecting export.
+
+Let's now import the ymap so that we can align the exterior with the world collisions. From the ``Sollumz Tools > General Tools > Ymap Tools`` click ``Import ymap.xml``, and select the ymap you exported from Codewalker earlier.
+
+<img src="https://user-images.githubusercontent.com/46362482/146681479-51a73227-16e0-4887-ad7a-1d45f9e3b201.gif" width="400" />  
+
+You should notice now that our house is lined up with the world collisions. 
+
+<img src="https://user-images.githubusercontent.com/46362482/146681525-f67e2881-05d6-4aa0-bf91-3f1ee7f82345.png" width="800" />
+
+Proceed to cut out the doors and windows of both the collision and the drawable in any way you'd like. *Note*: if you are modifying a [Bound Polygon Shape](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-shapes-box-sphere-cylinder-capsule) (i.e. Bound Box) and wish to edit the mesh data you must convert it to a [Bound Polygon Mesh](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-mesh) first! You can do this with the ``Sollumz Tools > Collision Tools > Create Bounds > Convert to Bound Poly Mesh`` operator. 
+
+<img src="https://user-images.githubusercontent.com/46362482/146681730-ec63f40f-75bd-4d51-9bae-19fd0a33074e.gif" width="400" />
