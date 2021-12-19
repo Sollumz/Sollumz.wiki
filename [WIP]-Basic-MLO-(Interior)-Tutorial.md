@@ -43,6 +43,25 @@ You should notice now that our house is lined up with the world collisions.
 
 <img src="https://user-images.githubusercontent.com/46362482/146681525-f67e2881-05d6-4aa0-bf91-3f1ee7f82345.png" width="800" />
 
-Proceed to cut out the doors and windows of both the collision and the drawable in any way you'd like. *Note*: if you are modifying a [Bound Polygon Shape](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-shapes-box-sphere-cylinder-capsule) (i.e. Bound Box) and wish to edit the mesh data you must convert it to a [Bound Polygon Mesh](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-mesh) first! You can do this with the ``Sollumz Tools > Collision Tools > Create Bounds > Convert to Bound Poly Mesh`` operator. 
+Proceed to cut out the doors and windows of both the collision and the drawable in any way you'd like. **Note**: if you are modifying a [Bound Polygon Shape](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-shapes-box-sphere-cylinder-capsule) (i.e. Bound Box) and wish to edit the mesh data you must convert it to a [Bound Polygon Mesh](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-mesh) first! You can do this with the ``Sollumz Tools > Collision Tools > Create Bounds > Convert to Bound Poly Mesh`` operator. 
 
 <img src="https://user-images.githubusercontent.com/46362482/146681730-ec63f40f-75bd-4d51-9bae-19fd0a33074e.gif" width="400" />
+
+You should end up with something like this:
+<img src="https://user-images.githubusercontent.com/46362482/146684247-fe86ce98-3219-4f6d-920b-d25ae5e6be2a.png" width="800" />
+
+## 3. Creating the shell and collision
+
+If you have not already, read the [Basic Ydr Creation Tutorial](https://github.com/Skylumz/Sollumz/wiki/Basic-Ydr-Creation-Tutorial) and [Basic Ybn Creation Tutorial](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial) to learn how to create drawables and collisions. I'd recommend modeling the shell first and then creating a [Bound Composite](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-composite) from the shell mesh you created like so:
+
+<img src="https://user-images.githubusercontent.com/46362482/146684411-df27789e-ff75-4b77-984d-f20676300bf1.gif" width="800" />
+
+I'd name the objects to something useful like ``mlo_test_shell`` and ``mlo_test_col``. From here feel free to texture your shell or make any other changes to your liking. Also be sure to [apply flags](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial#3-apply-collision-flags) to all of the [GeometryBVH](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial#3-apply-collision-flags) objects you created in your interior collision.
+
+## 4. Room IDs
+
+One thing the ybn tutorial does not mention is room IDs. When assigning materials to an interior collision, you will need to set the room IDs for each of the materials which determine which room the material is a part of. You can do this in the ``Material Properties > Sollumz`` panel.
+
+<img src="https://user-images.githubusercontent.com/46362482/146684708-5012e17f-4669-419b-b71b-9670dfeb4f83.png" width="400" />
+
+You will end up having one room with ID 0 which is the "limbo" room (represents the outside of the MLO). So the room IDs for the materials should not be 0. 
