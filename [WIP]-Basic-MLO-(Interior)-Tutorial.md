@@ -64,7 +64,7 @@ One thing the ybn tutorial does not mention is room IDs. When assigning material
 
 <img src="https://user-images.githubusercontent.com/46362482/146684708-5012e17f-4669-419b-b71b-9670dfeb4f83.png" width="400" />
 
-You will end up having one room with ID 0 which is the "limbo" room (represents the outside of the MLO). So the room IDs for the materials should not be 0.
+You will end up having one room with ID 0 which is the "limbo" room (represents the outside of the MLO). So the room IDs for the materials should not be 0. 
 
 ## Ytyp Creation
 
