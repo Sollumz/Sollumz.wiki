@@ -47,7 +47,9 @@ Proceed to cut out the doors and windows of both the collision and the drawable 
 
 <img src="https://user-images.githubusercontent.com/46362482/146681730-ec63f40f-75bd-4d51-9bae-19fd0a33074e.gif" width="400" />
 
+
 You should end up with something like this:
+
 <img src="https://user-images.githubusercontent.com/46362482/146684247-fe86ce98-3219-4f6d-920b-d25ae5e6be2a.png" width="800" />
 
 ## 3. Creating the shell and collision
