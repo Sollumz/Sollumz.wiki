@@ -60,11 +60,11 @@ I'd name the objects to something useful like ``mlo_test_shell`` and ``mlo_test_
 
 ## 4. Room IDs
 
-One thing the ybn tutorial does not mention is room IDs. When assigning materials to an interior collision, you will need to set the room IDs for each of the materials which determine which room the material is a part of. You can do this in the ``Material Properties > Sollumz`` panel.
+One thing the ybn tutorial does not mention is room IDs. When assigning materials to an interior collision, you will need to set the room IDs for each of the materials which determine which room the material's linked polygons are a part of. This is then used to determine which room the player is in. You can do this in the ``Material Properties > Sollumz`` panel.
 
 <img src="https://user-images.githubusercontent.com/46362482/146684708-5012e17f-4669-419b-b71b-9670dfeb4f83.png" width="400" />
 
-You will end up having one room with ID 0 which is the "limbo" room (represents the outside of the MLO). So the room IDs for the materials should not be 0. 
+The materials linked to walls and ceilings can have a room ID of 0 (the default value). Only the materials linked to floor polygons need their room ID set (which should be something greater than 0).
 
 ## Ytyp Creation
 
