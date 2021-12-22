@@ -138,4 +138,10 @@ You may want to limit it to "Selected Objects" since some objects will need "Use
 
 <img src="https://user-images.githubusercontent.com/46362482/147135993-7c4c6015-f7d8-4c7e-bbdc-26eb3622265f.png" width="400" />
 
-## 10. Import into Codewalker project
+## 10. Import into Codewalker
+
+You will need to import all of these files into a custom rpf archive. If you want to see your MLO in story mode you will need to set up a mods folder. In my case, I will be streaming the assets as a FiveM resource, so I have just created a folder in my GTA V directory and created an rpf inside called "mlotutorial.rpf".
+
+<img src="https://user-images.githubusercontent.com/46362482/147137569-a6ff952d-f45e-407e-b752-aa330055d87a.png " width="400" />
+
+
