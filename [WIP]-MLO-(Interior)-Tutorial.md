@@ -68,7 +68,7 @@ We now have everything we need to create a ytyp for the MLO. Open the ``Sollumz 
 
 Rename it to whatever you want, but it should stay consistent with the rest of the files. I named mine "mlo_test". 
 
-Next, we will need to create an Archetype that defines our shell. 
+Next, we will need to create an Archetype that defines our shell: 
 
 <img src="https://user-images.githubusercontent.com/46362482/146685099-4ee3dbf5-a476-4a8f-8c1c-3853ec4a1bdb.gif" width="800" />
 
