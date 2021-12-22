@@ -127,3 +127,15 @@ Next, set the correct "room from" and "room to" values. In my case, all of my po
 <img src="https://user-images.githubusercontent.com/46362482/147133529-27eb2fe1-2fc4-4e79-8afe-b8a31f432a99.gif" width="600" />
 
 Repeat this process for all your doors and windows.
+
+## 9. Export
+
+Everything on the Blender side of things is done, so you can export the ytyp, shell, exterior, interior collision, and world collisions. Ensure that the exterior and world collision files have the same name as the original file. If your shell, interior collision, or exterior has any transformations (position, rotation, or scale changed), then you will need to export those objects with "Use Parent Transforms" unchecked (found in the export window). If you imported a ymap to align your exterior then you will have to have this option unchecked when exporting it unless you moved it back to 0,0,0 and undid any scaling/rotation. 
+
+<img src="https://user-images.githubusercontent.com/46362482/147135676-7f74bfc6-641f-4e0a-b76f-0ec755983169.png" width="400" />
+
+You may want to limit it to "Selected Objects" since some objects will need "Use Parent Transforms" unchecked while others need it checked.
+
+<img src="https://user-images.githubusercontent.com/46362482/147135993-7c4c6015-f7d8-4c7e-bbdc-26eb3622265f.png" width="400" />
+
+## 10. Import into Codewalker project
