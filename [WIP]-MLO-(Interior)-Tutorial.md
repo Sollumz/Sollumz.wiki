@@ -158,7 +158,7 @@ Now, create a new ymap entity, set the archetype name to the name of the MLO arc
 
 <img src="https://user-images.githubusercontent.com/46362482/147140796-53922aae-fa31-48d2-8bad-f8efac715834.gif" width="600" />
 
-Align your shell with the exterior. Assuming you modeled the shell over-top of the exterior, you should be able to set the shell's position and rotation to the position and rotation of the exterior in the ymap. In my case, the exterior ``cs1_06_house2.ydr`` is included in the ymap ``cs1_06_strm_1.ymap``, so I can obtain the position and rotation from that file. You could also select the exterior in Codewalker or in Blender (if you imported the ymap).
+Align your shell with the exterior. Assuming you modeled the shell over-top of the exterior, you should be able to set the shell's position and rotation to the position and rotation of the exterior in the ymap. In my case, the exterior ``cs1_06_house2.ydr`` is included in the ymap ``cs1_06_strm_1.ymap``, so I can obtain the position and rotation from that file. You could also select the exterior in Codewalker or in Blender (if you imported the ymap) to view the position and rotation.
 
 You should now have something like this:
 
@@ -188,7 +188,7 @@ Save this occlusion ymap with all your other files.
 
 ## 13. Generating the manifest
 
-As with any custom asset, before putting it into the game we need to generate the _manifest.ymf file, or else you will not see the MLO in-game. This can easily be done from the Codewalker project window: 
+As with any custom asset, before putting it into the game we need to generate the _manifest.ymf file or else you will not see the MLO in-game. This can easily be done from the Codewalker project window: 
 
 <img src="https://user-images.githubusercontent.com/46362482/147144961-cbf95945-ecd6-4d86-b959-b5629dc37e4f.gif" width="600" />
 
