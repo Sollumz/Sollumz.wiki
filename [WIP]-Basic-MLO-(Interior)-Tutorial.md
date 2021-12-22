@@ -206,3 +206,6 @@ This step will differ depending on whether you are [streaming your assets in Fiv
 * _manifest.ymf
 * Occlusion ymap (if you had to modify this)
 
+That's it, you should now see your MLO in-game!
+
+<img src="https://user-images.githubusercontent.com/46362482/147146633-ca02a255-cf93-4a62-bae3-7782af454706.png" width="800" />
