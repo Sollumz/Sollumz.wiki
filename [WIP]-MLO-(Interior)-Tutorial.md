@@ -94,13 +94,13 @@ For me, I only have one room, so I will just use the "Create Limbo Room" tool ag
 
 ## 6. Room IDs
 
-One thing the ybn tutorial does not mention is room IDs. Room IDs are properties of collision materials that determine which room the material's linked polygons are a part of. 
+One thing the ybn tutorial does not mention is room IDs. Room IDs are properties of collision materials that determine which room the material's linked polygons are a part of. This is how the game determines which room the player is in. 
 
 You can find the room IDs here:
 
 <img src="https://user-images.githubusercontent.com/46362482/147132451-4ce3b64c-6b6f-4a02-988c-2f935080bd6d.png" width="400" />
 
-This is then used to determine which room the player is in. You can do this in the ``Material Properties > Sollumz`` panel.
+You can see the room IDs in the ``Material Properties > Sollumz`` panel.
 
 <img src="https://user-images.githubusercontent.com/46362482/146684708-5012e17f-4669-419b-b71b-9670dfeb4f83.png" width="400" />
 
