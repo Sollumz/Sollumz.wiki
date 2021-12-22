@@ -85,6 +85,7 @@ Every MLO instance needs a "limbo" room which is the size of the entire MLO inst
 <img src="https://user-images.githubusercontent.com/46362482/147131499-18ecd00e-f81d-445f-a880-54d3684ab4fa.gif" width="600" />
 
 If you can't see the room's blue bounding box, ensure "Show Room Gizmo" is enabled and you have the archetype's linked object selected.
+
 Now you can start defining the other rooms in your MLO. To make this process easier, there is a "Set Bounds From Selection" button which will automatically set the room extents based on your selected vertices.
 
 <img src="https://user-images.githubusercontent.com/46362482/147131604-e69fb00e-6e07-450d-a348-8e3bcd72b54f.gif" width="600" />
