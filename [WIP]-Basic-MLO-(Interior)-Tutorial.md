@@ -142,6 +142,67 @@ You may want to limit it to "Selected Objects" since some objects will need "Use
 
 You will need to import all of these files into a custom rpf archive. If you want to see your MLO in story mode you will need to set up a mods folder. In my case, I will be streaming the assets as a FiveM resource, so I have just created a folder in my GTA V directory and created an rpf inside called "mlotutorial.rpf".
 
-<img src="https://user-images.githubusercontent.com/46362482/147137569-a6ff952d-f45e-407e-b752-aa330055d87a.png " width="400" />
+<img src="https://user-images.githubusercontent.com/46362482/147137569-a6ff952d-f45e-407e-b752-aa330055d87a.png" width="400" />
 
+Restart Codewalker before moving on to the next step.
+
+## 11. Creating a Codewalker project
+
+Next, we will need to create a Codewalker project so we can create a ymap and edit the occlusions. Press "T" on your keyboard to bring up the tool panel, and create a new ymap file.
+
+<img src="https://user-images.githubusercontent.com/46362482/147139877-963511b9-6fc2-44a5-ac4e-71fe483340b6.gif" width="400" />
+
+Rename the ymap file to your liking. To stick with the file naming standards of GTA I will name mine "mlo_test_milo_". You can save both the ymap and the project to anywhere you want now, just be sure to remember to save whenever you make changes because you may have to restart Codewalker and reopen the project at some point.
+
+Now, create a new ymap entity, set the archetype name to the name of the MLO archetype name from the ytyp, and click "Calculate Streaming Extents".
+
+<img src="https://user-images.githubusercontent.com/46362482/147140796-53922aae-fa31-48d2-8bad-f8efac715834.gif" width="600" />
+
+Align your shell with the exterior. Assuming you modeled the shell over-top of the exterior, you should be able to set the shell's position and rotation to the position and rotation of the exterior in the ymap. In my case, the exterior ``cs1_06_house2.ydr`` is included in the ymap ``cs1_06_strm_1.ymap``, so I can obtain the position and rotation from that file. You could also select the exterior in Codewalker or in Blender (if you imported the ymap).
+
+You should now have something like this:
+
+<img src="https://user-images.githubusercontent.com/46362482/147141814-cdd66fa8-260a-46c7-909e-f1b917db8f61.png" width="600" />
+
+If not, ensure you have followed all steps correctly up to this point. Also, if the interior disappeared after moving/rotating it, try restarting Codewalker.
+
+## 12. Removing occlusions
+
+We're almost done here! All we need to do now is remove the occlusions. Switch to occlusions mode in Codewalker. 
+
+<img src="https://user-images.githubusercontent.com/46362482/147142892-bb78d532-ec3b-4a7f-8479-3a1f7d5274e0.gif" width="600" />
+
+Notice you can now see these blue and red models. These are the occluder models, and they tell the game engine to not render geometry when the camera is inside of them. So if there are occlusions where your interior is located, it will cause issues. 
+
+<img src="https://user-images.githubusercontent.com/46362482/147142966-25a40877-a3cc-436e-8b38-782972eafb02.png" width="600" />
+
+This is the case for me, so the first thing I am going to do is add the occlusion ymap to my project. Select any of the occlusions and in the project window you should see an "Occluder Model" window pop up. Select the "Add to Project" button and the occlusion ymap will be added to your project.
+
+<img src="https://user-images.githubusercontent.com/46362482/147143333-8b5ced2c-7cb4-4de2-b392-8cf6e964f2fe.gif" width="800" />
+
+Proceed to delete all occlusions that block your interior by selecting them and pressing the "del" key.
+
+<img src="https://user-images.githubusercontent.com/46362482/147144506-1cfff721-796b-4890-9d32-a358084b506a.gif" width="600" />
+
+Save this occlusion ymap with all your other files.
+
+## 13. Generating the manifest
+
+As with any custom asset, before putting it into the game we need to generate the _manifest.ymf file, or else you will not see the MLO in-game. This can easily be done from the Codewalker project window: 
+
+<img src="https://user-images.githubusercontent.com/46362482/147144961-cbf95945-ecd6-4d86-b959-b5629dc37e4f.gif" width="600" />
+
+Save this manifest file with your other files.
+
+## 15. Loading the MLO in-game
+
+This step will differ depending on whether you are [streaming your assets in FiveM](https://forum.cfx.re/t/how-to-stream-vehicles-models-from-server-to-client/274) or loading it into the mods folder. Bottom line, you will need to include all of the files you modified and created which should be:
+* Exterior drawable (.ydr)
+* World collisions (.ybn)
+* Interior "shell" drawable (.ydr)
+* Interior collision (.ybn)
+* Ytyp
+* Ymap that places your MLO
+* _manifest.ymf
+* Occlusion ymap (if you had to modify this)
 
