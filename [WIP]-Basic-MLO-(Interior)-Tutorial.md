@@ -118,7 +118,7 @@ Next, ensure the limbo room we created earlier is selected, and next to "Attache
 
 ## 8. Create Portals
 
-Now we need to create portals. Portals define where your doors and windows are located or any "hole" that makes the outside world visible. In Sollumz, creating portals is very simple. With your interior collision selected, simply select 4 verts and in the portal panel you can then click "Create Portal From Verts" and you should now see your portal.
+Now we need to create portals. Portals define where your doors and windows are located or any "hole" that makes the outside world visible. In Sollumz, creating portals is a very simple process. With your interior collision selected, simply select 4 verts, and in the portal panel click "Create Portal From Verts". You should now see your portal.
 
 <img src="https://user-images.githubusercontent.com/46362482/147133258-5bd48735-669f-455f-9b59-9220f46d1b29.gif" width="600" />
  
