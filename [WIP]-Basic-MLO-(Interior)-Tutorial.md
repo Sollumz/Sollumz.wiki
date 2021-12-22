@@ -60,15 +60,7 @@ If you have not already, read the [Basic Ydr Creation Tutorial](https://github.c
 
 I'd name the objects to something useful like ``mlo_test_shell`` and ``mlo_test_col``. From here feel free to texture your shell or make any other changes to your liking. Also be sure to [apply flags](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial#3-apply-collision-flags) to all of the [GeometryBVH](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial#3-apply-collision-flags) objects you created in your interior collision.
 
-## 4. Room IDs
-
-One thing the ybn tutorial does not mention is room IDs. When assigning materials to an interior collision, you will need to set the room IDs for each of the materials that determine which room the material's linked polygons are a part of. This is then used to determine which room the player is in. You can do this in the ``Material Properties > Sollumz`` panel.
-
-<img src="https://user-images.githubusercontent.com/46362482/146684708-5012e17f-4669-419b-b71b-9670dfeb4f83.png" width="400" />
-
-The materials linked to walls and ceilings can have a room ID of 0 (the default value). Only the materials linked to floor polygons need their room ID set (which should be something greater than 0).
-
-## 5. Ytyp Creation
+## 4. Ytyp Creation
 
 We now have everything we need to create a ytyp for the MLO. Open the ``Sollumz Tools > Archetype Definition`` panel and click ``Create YTYP``.
  
@@ -86,18 +78,32 @@ You should now have two archetypes—one for the MLO instance and one for the sh
 
 <img src="https://user-images.githubusercontent.com/46362482/147121838-02ca8070-3dec-4609-9090-c39d8ed9a8bb.png" width="400" />
 
-## 6. Creating Rooms
+## 5. Creating Rooms
 
 Every MLO instance needs a "limbo" room which is the size of the entire MLO instance and is the room that represents the outside world. In Sollumz, you can easily create a limbo room by simply clicking the "Create Limbo Room" in the "Rooms" subpanel.
 
-<img src="https://user-images.githubusercontent.com/46362482/147123443-879ad1d4-b564-4451-8e38-c05050e9526e.gif" width="600" />
+<img src="https://user-images.githubusercontent.com/46362482/147131499-18ecd00e-f81d-445f-a880-54d3684ab4fa.gif" width="600" />
 
 If you can't see the room's blue bounding box, ensure "Show Room Gizmo" is enabled and you have the archetype's linked object selected.
 Now you can start defining the other rooms in your MLO. To make this process easier, there is a "Set Bounds From Selection" button which will automatically set the room extents based on your selected vertices.
 
-<img src="https://user-images.githubusercontent.com/46362482/147129049-588dd83f-db7a-423b-9f49-279875f3bca3.gif" width="600" />
+<img src="https://user-images.githubusercontent.com/46362482/147131604-e69fb00e-6e07-450d-a348-8e3bcd72b54f.gif" width="600" />
 
 For me, I only have one room, so I will just use the "Create Limbo Room" tool again to get a room with the size of the whole interior and rename it to "main".
+
+## 6. Room IDs
+
+One thing the ybn tutorial does not mention is room IDs. When assigning materials to an interior collision, you will need to set the room IDs for each of the materials that determine which room the material's linked polygons are a part of. 
+
+You can find the room IDs here:
+
+<img src="https://user-images.githubusercontent.com/46362482/147132451-4ce3b64c-6b6f-4a02-988c-2f935080bd6d.png" width="400" />
+
+This is then used to determine which room the player is in. You can do this in the ``Material Properties > Sollumz`` panel.
+
+<img src="https://user-images.githubusercontent.com/46362482/146684708-5012e17f-4669-419b-b71b-9670dfeb4f83.png" width="400" />
+
+The materials linked to walls and ceilings can have a room ID of 0 (the default value). Only the materials linked to floor polygons need their room ID set (which should be something greater than 0).
 
 ## 7. Add shell as an entity
 
@@ -107,4 +113,7 @@ The entities contained within an MLO instance are defined in the ytyp—not the 
 
 Next, ensure the limbo room we created earlier is selected, and next to "Attached Room" click "Set to Selected". The shell should always be added to the limbo room. 
 
+<img src="https://user-images.githubusercontent.com/46362482/147131652-135b0eaf-2e83-457f-8913-6663a960d733.gif" width="600" />
+
+## 8. Create Portals
 
