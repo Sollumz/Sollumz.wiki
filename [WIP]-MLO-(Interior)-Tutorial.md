@@ -94,7 +94,7 @@ For me, I only have one room, so I will just use the "Create Limbo Room" tool ag
 
 ## 6. Room IDs
 
-One thing the ybn tutorial does not mention is room IDs. When assigning materials to an interior collision, you will need to set the room IDs for each of the materials that determine which room the material's linked polygons are a part of. 
+One thing the ybn tutorial does not mention is room IDs. Room IDs are properties of collision materials that determine which room the material's linked polygons are a part of. 
 
 You can find the room IDs here:
 
