@@ -68,7 +68,7 @@ One thing the ybn tutorial does not mention is room IDs. When assigning material
 
 The materials linked to walls and ceilings can have a room ID of 0 (the default value). Only the materials linked to floor polygons need their room ID set (which should be something greater than 0).
 
-## Ytyp Creation
+## 5. Ytyp Creation
 
 We now have everything we need to create a ytyp for the MLO. Open the ``Sollumz Tools > Archetype Definition`` panel and click ``Create YTYP``.
  
@@ -81,3 +81,30 @@ Next, we will need to create an Archetype that defines our shell.
 <img src="https://user-images.githubusercontent.com/46362482/146685099-4ee3dbf5-a476-4a8f-8c1c-3853ec4a1bdb.gif" width="800" />
 
 Then, we will need to create an Archetype that defines the MLO instance. Repeat the same process as you did for the shell, but select "MLO" from the dropdown and select your interior collision.
+
+You should now have two archetypes—one for the MLO instance and one for the shell drawable. 
+
+<img src="https://user-images.githubusercontent.com/46362482/147121838-02ca8070-3dec-4609-9090-c39d8ed9a8bb.png" width="400" />
+
+## 6. Creating Rooms
+
+Every MLO instance needs a "limbo" room which is the size of the entire MLO instance and is the room that represents the outside world. In Sollumz, you can easily create a limbo room by simply clicking the "Create Limbo Room" in the "Rooms" subpanel.
+
+<img src="https://user-images.githubusercontent.com/46362482/147123443-879ad1d4-b564-4451-8e38-c05050e9526e.gif" width="600" />
+
+If you can't see the room's blue bounding box, ensure "Show Room Gizmo" is enabled and you have the archetype's linked object selected.
+Now you can start defining the other rooms in your MLO. To make this process easier, there is a "Set Bounds From Selection" button which will automatically set the room extents based on your selected vertices.
+
+<img src="https://user-images.githubusercontent.com/46362482/147129049-588dd83f-db7a-423b-9f49-279875f3bca3.gif" width="600" />
+
+For me, I only have one room, so I will just use the "Create Limbo Room" tool again to get a room with the size of the whole interior and rename it to "main".
+
+## 7. Add shell as an entity
+
+The entities contained within an MLO instance are defined in the ytyp—not the ymap, so we must add the interior shell as an entity. With the object shell selected, select the MLO archetype, open the entities panel, and select "Add Selected Object as Entity".
+
+<img src="https://user-images.githubusercontent.com/46362482/147122656-e9f52070-6f5c-4a50-9474-05fce08aca28.gif" width="600" />
+
+Next, ensure the limbo room we created earlier is selected, and next to "Attached Room" click "Set to Selected". The shell should always be added to the limbo room. 
+
+
