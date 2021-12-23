@@ -33,7 +33,7 @@ You will need to cut out the windows and doors for the exterior and collisions. 
 
 <img src="https://user-images.githubusercontent.com/46362482/146681356-c97fc332-6f0b-49b6-8089-ebf4b9231020.gif" width="800" />
 
-You may also notice that the [Bound Composite](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-composite) is located at ``0,0,0``, far away from the rest of the collisions. To fix this you can run the [Center Composite tool](https://github.com/Skylumz/Sollumz/wiki/Tools#center-composite), which will center the composite empty to the rest of the collision objects without affecting export.
+You may also notice that the [Bound Composite](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-composite) is located at ``0,0,0``, far away from the rest of the collisions. To fix this you can run the [Center Composite tool](https://github.com/Skylumz/Sollumz/wiki/Tools#center-composite), which will center the composite empty to the rest of the collision objects without affecting export. This step is not required but can make the world collision easier to work with in Blender.
 
 Let's now import the ymap so that we can align the exterior with the world collisions. From the ``Sollumz Tools > General Tools > Ymap Tools`` click ``Import ymap.xml``, and select the ymap you exported from Codewalker earlier.
 
