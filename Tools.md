@@ -46,7 +46,7 @@ Much like the **Create Shader** tool for Drawables, this operator creates a coll
 This only works on objects that have mesh data. The YBN format requires that each object has only one collision material. However, since Bound Poly Mesh is made up of Bound Poly Triangles, it _can_ have multiple materials.
 
 ### Center Composite
-When importing world collisions, the Bound Composite empty object will be positioned at 0,0,0 while the rest of the collision objects will be positioned far off away from the origin. This tool is provided to center the Bound Composite empty object with the rest of the collisions. Using this tool will have no effect on export.
+When importing world collisions, the Bound Composite empty object will be positioned at 0,0,0 while the rest of the collision objects will be positioned far off away from the origin. This tool is provided to center the Bound Composite empty object with the rest of the collisions. Using this tool will have no effect on export. **Note: Must have a Bound Composite empty selected!**
 
 ### Flag Presets
 Flag presets allow you to quickly set collision flags for a Bound Geometry or Bound GeometryBVH object. If you have made any flag presets that you think may be useful to others please share them and we may bundle them with Sollumz!
