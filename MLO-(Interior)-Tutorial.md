@@ -1,5 +1,7 @@
 **Note:** This tutorial uses the new ytyp tools which are unreleased, so you must download Sollumz from the Github repo to follow along. Just note that some features can break on the Github repo since it is being actively developed.
 
+***
+
 This guide will teach you how to create an MLO using Sollumz. This tutorial assumes you already know how to [create drawables](https://github.com/Skylumz/Sollumz/wiki/Basic-Ydr-Creation-Tutorial) and [collisions](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial).
 
 We will be creating an interior for this house in Paleto Bay.
