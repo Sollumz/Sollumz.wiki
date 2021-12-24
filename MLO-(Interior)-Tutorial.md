@@ -29,7 +29,11 @@ Next, switch to collision mode in Codewalker.
 
 Now select the collision that is a part of your exterior. Repeat the same process for the exterior ydr, but this time you will be looking for a .ybn file.
 
-Finally, you will want to obtain the ymap. Switch back to entity mode and select the exterior again. In the selection panel, you should see a "ymap" field. This is the name of the ymap that the exterior is a part of. Copy that name, search for it in the RPF explorer, and export the XML.
+Finally, you will want to obtain the ymap. Switch back to entity mode and select the exterior again. In the selection panel, you should see a "ymap" field. This is the name of the ymap that the exterior is a part of. 
+
+<img src="https://user-images.githubusercontent.com/46362482/147365238-2bb684e1-06d6-477b-bffd-57981e090a96.png" width="400" /> 
+
+Copy that name, search for it in the RPF explorer, and export the XML.
 
 ## 2. Modifying the files
 
