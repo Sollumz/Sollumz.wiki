@@ -162,7 +162,7 @@ Next, we will need to create a Codewalker project so we can create a ymap and ed
 
 Rename the ymap file to your liking. To stick with the file naming standards of GTA I will name mine "mlo_test_milo_". You can save both the ymap and the project to anywhere you want now, just be sure to remember to save whenever you make changes because you may have to restart Codewalker and reopen the project at some point.
 
-Now, create a new ymap entity, set the archetype name to the name of the MLO archetype name from the ytyp, and click "Calculate Streaming Extents".
+Now, create a new ymap entity, set the archetype name to the name of the MLO archetype from the ytyp, and click "Calculate Streaming Extents".
 
 <img src="https://user-images.githubusercontent.com/46362482/147140796-53922aae-fa31-48d2-8bad-f8efac715834.gif" width="600" />
 
