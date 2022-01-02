@@ -9,7 +9,7 @@ Thanks for using Sollumz!
 ## Prerequisite Knowledge
 * A basic understanding of Blender and 3D modeling. ([This is a great place to start](https://www.youtube.com/watch?v=NyJWoyVx_XI&list=PLjEaoINr3zgEq0u2MzVgAaHEBt--xLB6U))
 * A basic understanding of modding in GTA V including using Codewalker.
-* A basic understanding of the RAGE file formats. More tutorials for beginners related to this plugin will eventually be made.  (For now see Dekurwinator's [tutorials](https://dekurwinator-mods.bitrix24.site/tutorials/) for a place to start)
+* A basic understanding of the RAGE file formats. More tutorials for beginners related to this plugin will eventually be made.
 
 ## Requirements
 
