@@ -12,6 +12,8 @@ To embed a collision, simply place the Bound Composite under the drawable
 
 ![embedded collision](https://user-images.githubusercontent.com/46362482/142732321-01dc4788-b26d-4aa0-a0d7-c6848c5afa09.png)
 
+Just remember to set the ``PhysicsDictionary`` property of the ytyp to the name of the drawable for it to work in-game.
+
 ## Drawable Dictionary (.ydd.xml)
 ### Importing
 Just as you would do with YDR, an embedded texture folder (of the same name as the YDR) must exist in the same directory as the YDD.
