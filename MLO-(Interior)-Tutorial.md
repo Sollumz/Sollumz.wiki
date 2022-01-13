@@ -51,12 +51,13 @@ You should notice now that our house is lined up with the world collisions.
 
 <img src="https://user-images.githubusercontent.com/46362482/146681525-f67e2881-05d6-4aa0-bf91-3f1ee7f82345.png" width="800" />
 
-Proceed to cut out the doors and windows of both the collision and the drawable in any way you'd like. **Note**: if you are modifying a [Bound Polygon Shape](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-shapes-box-sphere-cylinder-capsule) (i.e. Bound Polygon Box) and wish to edit the mesh data you must convert it to a [Bound Polygon Mesh](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-mesh) first! You can do this by clicking the ``Sollumz Tools > Collision Tools > Create Bounds > Create Bound Poly Mesh`` operator while the object you wish to convert is selected. You will also want to tick "Replace Original", so that it will not create a new object.
+Proceed to cut out the doors and windows of both the collision and the drawable in any way you'd like. **Note**: if you are modifying a [Bound Polygon Shape](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-shapes-box-sphere-cylinder-capsule) (i.e. Bound Polygon Box) and wish to edit the mesh data you must convert it to a [Bound Polygon Mesh](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-mesh) first! You can do this by clicking the ``Sollumz Tools > Collision Tools > Create Bounds > Create Polygon Bound`` operator while the object you wish to convert is selected and the "Bound Polygon Mesh" item is selected from the dropdown. You will also want to tick "Replace Original" so that it will not create a new object.
 
 <img src="https://user-images.githubusercontent.com/46362482/149412556-c57d9255-47d2-4a95-b1ae-db9e09a5fff9.gif" width="400" />
 
 
 You should end up with something like this:
+
 
 <img src="https://user-images.githubusercontent.com/46362482/146684247-fe86ce98-3219-4f6d-920b-d25ae5e6be2a.png" width="800" />
 
