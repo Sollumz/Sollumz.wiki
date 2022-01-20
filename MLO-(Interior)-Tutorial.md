@@ -67,6 +67,8 @@ If you have not already, read the [Basic Ydr Creation Tutorial](https://github.c
 
 <img src="https://user-images.githubusercontent.com/46362482/146684411-df27789e-ff75-4b77-984d-f20676300bf1.gif" width="800" />
 
+The "shell" is generally the mesh with the walls, floors, and ceilings of the interior.
+
 I'd name the objects to something useful like ``mlo_test_shell`` and ``mlo_test_col``. From here feel free to texture your shell or make any other changes to your liking. Also be sure to [apply flags](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial#3-apply-collision-flags) to all of the [GeometryBVH](https://github.com/Skylumz/Sollumz/wiki/Basic-Ybn-Creation-Tutorial#3-apply-collision-flags) objects you created in your interior collision.
 
 ## 4. Ytyp Creation
