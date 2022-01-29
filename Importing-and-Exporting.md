@@ -37,7 +37,7 @@ The base of a static collision is its Bound Composite. This object will be the p
 
 ## Clip Dictionary (.ycd.xml)
 ### Importing
-Requires selecting [Target skeleton](github.com/Skylumz/Sollumz/wiki/Importing-and-Exporting#animation-menu).
+Requires selecting [Target skeleton](https://github.com/Skylumz/Sollumz/wiki/Importing-and-Exporting#animations-menu).
 
 ### Exporting
 YCDs should be structured as such: 
