@@ -33,21 +33,39 @@ The base of a static collision is its Bound Composite. This object will be the p
 
 ![ybn structure](https://i.imgur.com/W94ybvH.png)
 
+![ydd structure](https://i.imgur.com/o8GD0Hk.png)
+
+## Clip Dictionary (.ycd.xml)
+### Importing
+Requires selecting [Target skeleton](github.com/Skylumz/Sollumz/wiki/Importing-and-Exporting#animation-menu).
+
+### Exporting
+YCDs should be structured as such: 
+
+![ycd structure](https://i.imgur.com/n3kjc6Y.png)
+
 ***
 
 ## Import Options
-* **Import Directory** - Imports all Codewalker XML files the directory provided.
+### Batch Mode
+* **Selected File** - Imports only selected file.
+* **Directory** - Imports all Codewalker XML files the directory provided.
 
-![import dir](https://user-images.githubusercontent.com/35295214/141876110-dd0e6542-9093-4e4a-bab5-fa617445b4a8.PNG)
+![import dir](https://i.imgur.com/otXgTLH.png)
+
+### Animations Menu
+* **Target skeleton** - Defines default skeleton to apply animation on. Can be changed later.
+
+![target skeleton](https://i.imgur.com/4PsnIW1.png)
 
 ## Export Options
 ### Batch Mode
-![batch mode](https://user-images.githubusercontent.com/35295214/141876795-25bde78e-3196-4406-ae2a-3586560db5d8.PNG)41
-* **OFF** - Uses [Limit To](https://github.com/Skylumz/Sollumz/wiki/Importing-and-Exporting/_edit#info-menu) options
-* **SCENE** - Exports every sollum object found in every scene. 
-* **COLLECTION** - Exports all collections (excluding content from children collections)
-* **SCENE COLLECTIONS** - Exports all collections including master (including content from children collections)
-* **ACTIVE SCENE COLLECTIONS** - Exports all active collections (including content from children collections)
+![batch mode](https://user-images.githubusercontent.com/35295214/141876795-25bde78e-3196-4406-ae2a-3586560db5d8.PNG)
+* **Off** - Uses [Limit To](https://github.com/Skylumz/Sollumz/wiki/Importing-and-Exporting/_edit#info-menu) options
+* **Scene** - Exports every sollum object found in every scene. 
+* **Collection** - Exports all collections (excluding content from children collections)
+* **Scene Collections** - Exports all collections including master (including content from children collections)
+* **Active Scene Collections** - Exports all active collections (including content from children collections)
 
 ### Info Menu
 ![info menu](https://user-images.githubusercontent.com/35295214/141875798-5a0ee726-ce52-4fdc-a284-57eca7df9860.PNG)
