@@ -11,9 +11,9 @@ We will be creating an interior for this house in Paleto Bay.
 ## 1. Obtaining the necessary files
 
 When creating any MLO, there are a few things you will need to acquire in Codewalker:
-* .ydr file for the exterior
-* World collisions for the exterior (ybn)
-* .ymap file that places the exterior
+* Drawable for the exterior (.ydr)
+* World collisions for the exterior (.ybn)
+* Map placement file that places the exterior (.ymap)
 
 For the exterior, simply select the exterior in Codewalker while in entity mode and note the name of the object in the selection panel
 
