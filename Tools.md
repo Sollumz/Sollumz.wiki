@@ -10,6 +10,11 @@ The tools menu can be found in the 3D view sidebar
 ### Views
 These options allow you to hide various different Sollumz objects from the view with ease.
 
+### Debug Tools
+Some updates may have caused the sollum type of objects in the scene to change. The **Debug Hierarchy** tool can fix this. Select the object you want to fix, choose the sollum type that the object _should_ be from the dropdown, and click "Fix Hierarchy".
+
+<img src="https://i.imgur.com/x8oXMCz.gif" alt="sollumz fix hierarchy" width="500" />
+
 ### Ymap Tools
 Here you can import/export .ymap.xml files. If you have objects in the scene that are entities of the imported YMAP, each of these objects will have its position set according to the YMAP. Under the **Entity** sub-panel, you can edit the properties of the selected entity (Drawable objects only). Exporting will take these entity properties from all the Drawables in the scene and place them in the exported .ymap.xml file.
 
