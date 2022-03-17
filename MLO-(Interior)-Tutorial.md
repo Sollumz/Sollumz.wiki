@@ -145,11 +145,13 @@ Repeat this process for all your doors and windows.
 
 ## 9. Export
 
-Everything on the Blender side of things is done, so you can export the ytyp, shell, exterior, interior collision, and world collisions. Ensure that the exterior and world collision files have the same name as the original file. If your shell, interior collision, or exterior has any transformations (position, rotation, or scale changed), then you will need to export those objects with "Use Parent Transforms" unchecked (found in the export window). If you imported a ymap to align your exterior then you will have to have this option unchecked when exporting it unless you moved it back to 0,0,0 and undid any scaling/rotation. 
+Everything on the Blender side of things is done, so you can export the ytyp, shell, exterior, interior collision, and world collisions. Ensure that the exterior and world collision files have the same name as the original file. If your shell, interior collision, or exterior has any transformations (position, rotation, or scale changed), then you will need to export those objects with "Use Parent Transforms" unchecked (found in the export window). If you imported a ymap to align your exterior then you will have to have this option unchecked when exporting it unless you moved it back to 0,0,0 and undid any scaling/rotation.
+ 
+**Note:**  "Use Parent Transforms" only affects the transforms of the top-level drawable empty object. So if you for some reason lined up your shell by moving the geometry mesh object (not the parent empty) and export with "Use Parent Transforms" unchecked it will do nothing. Make sure you position your drawable/collision with the parent empty—not the mesh objects inside of the empty. 
 
 <img src="https://user-images.githubusercontent.com/46362482/147135676-7f74bfc6-641f-4e0a-b76f-0ec755983169.png" width="400" />
 
-You may want to limit it to "Selected Objects" since some objects will need "Use Parent Transforms" unchecked while others need it checked.
+The world collisions need to be exported with "Use Parent Transforms" _checked_, since they are positioned in world space.  You can limit the export to "Selected Objects" to export things separately. 
 
 <img src="https://user-images.githubusercontent.com/46362482/147135993-7c4c6015-f7d8-4c7e-bbdc-26eb3622265f.png" width="400" />
 
@@ -180,6 +182,8 @@ You should now have something like this:
 <img src="https://user-images.githubusercontent.com/46362482/147141814-cdd66fa8-260a-46c7-909e-f1b917db8f61.png" width="600" />
 
 If not, ensure you have followed all steps correctly up to this point. Also, if the interior disappeared after moving/rotating it, try restarting Codewalker.
+
+If you see the bounding box but there is nothing inside of it, you probably exported the shell incorrectly. This happens when you either import a ymap to line up your shell/interior collision with the exterior or move it manually. If you do that and export without having "Use Parent Transforms" checked and try to position the entity in the ymap, the geometry will be offsetted. Let's say you imported a ymap in Blender to align your shell. The drawable is now at ``123, 456, 789``. You export with "Use Parent Transforms" _checked_ (wrong) and place the shell in the ymap at the position ``123, 456, 789``. The actual origin of the geometry would now be at ``246, 912, 1578`` (``position of drawable in blender + position of ymap entity``). Unchecking "Use Parent Transforms" will export the shell at ``0, 0, 0`` (and reset rotation) so that when you place it with the ymap, the origin of geometry will actually be at the position you specify in the ymap. Return to [step 9](https://github.com/Skylumz/Sollumz/wiki/MLO-(Interior)-Tutorial#9-export) and ensure you export the shell and interior collision with "Use Parent Transforms" unchecked. 
 
 ## 12. Removing occlusions
 
