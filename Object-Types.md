@@ -8,11 +8,11 @@ These are basic shapes that can be used in your collisions to simplify geometry.
 
 ### Bound Geometry/Bound Geometry BVH
 
-These are more complex "bounding volume hierarchies" that contain much more data than the other bound types. These bound objects must be parented to a Bound Composite and can only contain Bound Polygons.
+These are more complex "bounding volume hierarchies" that contain much more data than the other bound types. These bound objects must be parented to a Bound Composite and can only contain Bound Polygons. Bound Geometry types are only found in yfts or ydrs with embedded collisions. Bound Geometry objects cannot contain any of the [Bound Polygon Shapes](https://github.com/Skylumz/Sollumz/wiki/Object-Types#bound-polygon-shapes-box-sphere-cylinder-capsule).
 
 ### Bound Polygon Shapes (Box, Sphere, Cylinder, Capsule)
 
-These are similar to Bound Shapes, but they must be parented to a Bound Geometry. Usually, you'd want to use these instead of Bound Shapes.
+These are similar to Bound Shapes, but they must be parented to a Bound GeometryBVH. Usually, you'd want to use these instead of Bound Shapes.
 
 ### Bound Polygon Mesh
 A Bound Polygon containing mesh data. Must be parented to a Bound Geometry.
