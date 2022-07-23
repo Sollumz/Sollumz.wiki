@@ -32,7 +32,7 @@
 *9/10 the reason something imports incorrectly is your Sollumz version is outdated, keep your Sollumz up to date.
 
 
-## Im getting the error "object has no attribute "sollum_type" when exporting
+## I'm getting the error "object has no attribute "sollum_type" when exporting
 *Your object materials must be all Sollumz materials for it to properly export.
 
 
@@ -40,5 +40,5 @@
 * Check if your object hierarchy is correct, or you probably didn't select hierarchy when going to export.
 
 
-## I am getting the error "object does not have geometry data" when exporting
+## I'm getting the error "object does not have geometry data" when exporting
 * Your object hierarchy is incorrect or your drawable model is empty / missing drawable geometry.
