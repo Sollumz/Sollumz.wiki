@@ -21,7 +21,7 @@
 
 
 ## When I import a YDR the textures are not loaded
-*  Save all the textures from either the model viewer (in Codewalker) or from the .YTD. In Blender go to file -> external data -> find missing files
+* Save all the textures from either the model viewer (in Codewalker) or from the .YTD. In Blender go to file -> external data -> find missing files
 
 
 ## My MLO shows up in Codewalker but not in game?
@@ -29,11 +29,11 @@
 
 
 ## I'm getting an error when importing a file
-*9/10 the reason something imports incorrectly is your Sollumz version is outdated, keep your Sollumz up to date.
+* 9/10 the reason something imports incorrectly is your Sollumz version is outdated, keep your Sollumz up to date.
 
 
 ## I'm getting the error "object has no attribute "sollum_type" when exporting
-*Your object materials must be all Sollumz materials for it to properly export.
+* Your object materials must be all Sollumz materials for it to properly export.
 
 
 ## When exporting I get the error "no objects of type: drawable dictionary or drawable or bound composite to export
