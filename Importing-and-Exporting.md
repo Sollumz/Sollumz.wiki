@@ -74,8 +74,4 @@ YCDs should be structured as such:
 * **Sollum Types - Drawables** - Option to enable/disable exporting drawables.
 * **Sollum Types - Drawable Dictionarys** - Option to enable/disable exporting drawable dictionarys.
 * **Sollum Types - Bounds** - Option to enable/disable exporting bounds.
-
-### Geometry Menu
-![geo menu](https://user-images.githubusercontent.com/35295214/141875801-979ec42d-616b-4c07-8929-5f68dbbc3c77.PNG)
-* **Use Transforms** - Exports all Sollum geometries with the transforms applied
  
