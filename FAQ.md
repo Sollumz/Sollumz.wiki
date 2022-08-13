@@ -22,7 +22,7 @@
 
 ## When I import a YDR/YFT/YDD the textures are not loaded
 * Remember to export all the textures used by the model from either the model viewer from CodeWalker RPF Explorer or inside CodeWalker Map Viewer, you can find a button called `Save all Textures` in Material tab, create a new folder with a different name than the model and select it.
-* Then in Blender go to `File` -> `External Data` -> `Find Missing Files` and select the folder where you have all the textures.
+* Then in Blender go to `File` > `External Data` > `Find Missing Files` and select the folder where you have all the textures.
 
 
 ## My MLO shows up in CodeWalker but not in game?
