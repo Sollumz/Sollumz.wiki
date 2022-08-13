@@ -60,8 +60,8 @@
 * Only Principled BSDF shader is supported during material conversion operations, anything else must be converted or recreated using Principled BSDF as base.
 
 ## I'm getting the error `RuntimeError: Error: Tangent space computation needs an UVMap, "(null)" not found, aborting`
-* One of your meshes are empty, or you are trying to export a mesh without any UVMap, you can check if your model has a UVMap selecting it.
-* Go to `Object Data Properties` > `UV Maps` and make sure you have at least one UVMap.
+* One of your meshes are empty or you are trying to export a mesh without any UVMap. 
+* You can check if your model has a UVMap going to `Object Data Properties` > `UV Maps` and make sure you have at least one UVMap.
 
 ## I created a collision (external or embedded) but it isn't working.
 * Remember to set `default` flags to your `Bound GeometryBVH` object.
