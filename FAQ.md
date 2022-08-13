@@ -49,6 +49,7 @@
 
 ## I'm getting the error `KeyError: 'bpy_prop_collection[key]: key "Image Texture" not found'`
 * One of your materials has a missing node connection between Color node and an Image Texture, which is 100% needed in order to export the model.
+* Check shading tab to find more.
 
 ## I'm getting the error `ModuleNotFoundError: No module named 'Sollumz-main.ytyp.operators.Entity'; 'Sollumz-main.ytyp.operators' is not a package`
 * Uninstall Sollumz then restart Blender to be able to install a newer version.
