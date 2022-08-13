@@ -57,7 +57,7 @@
 * Your mesh has no geometry, add at least one material to your object to be able to export it.
 
 ## I'm getting the error `KeyError: 'bpy_prop_collection[key]: key "Principled BSDF" not found'`
-* Just Principled BSDF shader is supported during material conversion operations, anything else must be converted or recreated using Principled BSDF as base.
+* Only Principled BSDF shader is supported during material conversion operations, anything else must be converted or recreated using Principled BSDF as base.
 
 ## I'm getting the error `RuntimeError: Error: Tangent space computation needs an UVMap, "(null)" not found, aborting`
 * One of your meshes are empty, or you are trying to export a mesh without any UVMap, you can check if your model has a UVMap selecting it.
