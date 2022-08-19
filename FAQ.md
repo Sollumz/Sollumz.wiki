@@ -107,4 +107,10 @@
 
 
 ## I created a collision (external or embedded) but it isn't working.
-* Remember to set `default` flags to your `Bound GeometryBVH` object.
+* Remember to set `General (default)` flags set to your `Bound GeometryBVH` object.
+
+***
+
+## I can't add entities to my MLO, I got the following warning: `There're no rooms to attach entities to`
+* You didn't create any Room for your MLO Archetype
+* PD: Setting Room IDs in your collision materials _**WON'T**_ magically create any room for you, this must be done manually using the YTYP tools.
