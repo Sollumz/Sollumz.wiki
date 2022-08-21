@@ -100,7 +100,8 @@
 
 
 ## I'm getting the error `RuntimeError: Error: Tangent space computation needs an UVMap, "(null)" not found, aborting`
-* One of your meshes are empty or you are trying to export a mesh without any UVMap. 
+* One of your meshes are empty (Drawable Models must have at least one mesh as children).
+* One of your meshes has no UVMaps whatsoever.
 * You can check if your model has a UVMap going to `Object Data Properties` > `UV Maps` and make sure you have at least one UVMap.
 
 ***
