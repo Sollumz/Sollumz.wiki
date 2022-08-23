@@ -115,3 +115,10 @@
 ## I can't add entities to my MLO, I got the following warning: `There're no rooms to attach entities to`
 * You didn't create any Room for your MLO Archetype
 * PD: Setting Room IDs in your collision materials _**WON'T**_ magically create any room for you, this must be done manually using the YTYP tools.
+
+***
+
+## I can't find the `Center Composite` button.
+* This button was removed, if you do not see the button then you can skip that step.
+
+***
