@@ -119,6 +119,6 @@
 ***
 
 ## I can't find the `Center Composite` button.
-* This button was removed, if you do not see the button then you can skip that step.
+* This button was removed, you can skip using it.
 
 ***
