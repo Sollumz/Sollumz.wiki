@@ -18,9 +18,7 @@ Thanks for using Sollumz!
 
 ## Installation
 
-Note: Users should always download the **latest release**—don't clone the repository. 
-
-  1. Go to [Sollumz' GitHub](https://github.com/Skylumz/Sollumz)
+  1. Go to the [Sollumz GitHub repository](https://github.com/Skylumz/Sollumz)
   1. Press the big green button that says `Code`
   1. Click `Download ZIP` and DO NOT unzip it
   1. Start Blender
