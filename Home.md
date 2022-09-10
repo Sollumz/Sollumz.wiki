@@ -13,17 +13,20 @@ Thanks for using Sollumz!
 
 ## Requirements
 
-  * Blender 3.0 or later - [blender.org](http://www.blender.org/download/)
-  * Codewalker Dev 36 or later - (https://discord.gg/BxfKHkk)
+  * Blender 3.0/3.1/3.3 - [blender.org](http://www.blender.org/download/)
+  * CodeWalker Dev 44 or later - (https://discord.gg/BxfKHkk)
 
 ## Installation
 
 Note: Users should always download the **latest release**—don't clone the repository. 
 
-  1. Download the latest release, but don't unzip it!
+  1. Go to [Sollumz' GitHub](https://github.com/Skylumz/Sollumz)
+  1. Press the big green button that says `Code`
+  1. Click `Download ZIP` and DO NOT unzip it
   1. Start Blender
   1. Click menu _`File > User Preferences...`_
   1. Activate the _`Addons`_ section
-  1. Click _`Install...`_ button at the top
+  1. Click _`Install...`_ button at the top (Make sure you don't have `Enabled Add-ons Only` checked)
   1. Open the downloaded archive
-  1. The following entry should be shown: _`Import: Sollumz`_
+  1. The following entry should be shown: _`Import-Export: Sollumz`_
+  1. Check the checkbox on the left
