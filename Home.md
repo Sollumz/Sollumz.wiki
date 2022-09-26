@@ -13,7 +13,7 @@ Thanks for using Sollumz!
 
 ## Requirements
 
-  * Blender - [blender.org](http://www.blender.org/download/)
+  * Blender 3.0 or greater (3.3 is recommended)- [blender.org](http://www.blender.org/download/)
   * CodeWalker Dev 44 or later. [Download](https://cdn.discordapp.com/attachments/351357358460370944/1002916550153613322/CodeWalker30_dev44.zip)
 
 ## Installation
