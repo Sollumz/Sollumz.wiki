@@ -29,3 +29,8 @@ Thanks for using Sollumz!
   1. Open the downloaded archive
   1. The following entry should be shown: _`Import-Export: Sollumz`_
   1. Check the checkbox on the left
+
+## :heart: Support Sollumz
+Support the development of Sollumz by [becoming a patron](https://www.patreon.com/coltfox), and get recognized below!
+
+_your name here (be the first!)_
