@@ -33,4 +33,6 @@ Thanks for using Sollumz!
 ## :heart: Support Sollumz
 Support the development of Sollumz by [becoming a patron](https://www.patreon.com/coltfox), and get recognized below!
 
-_your name here (be the first!)_
+Thanks, everyone for supporting!
+    
+    Gusepe73, StrangerX-01
