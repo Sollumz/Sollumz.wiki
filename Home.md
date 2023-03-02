@@ -35,4 +35,4 @@ Support the development of Sollumz by [becoming a patron](https://www.patreon.co
 
 Thanks, everyone for supporting!
     
-    Gusepe73, StrangerX-01
+    Gusepe73, StrangerX-01, MrVicho13, micheal brennan, Kovy Live
