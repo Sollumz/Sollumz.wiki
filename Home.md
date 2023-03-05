@@ -35,4 +35,5 @@ Support the development of Sollumz by [becoming a patron](https://www.patreon.co
 
 Thanks, everyone for supporting!
     
-    StrangerX-01, Gusepe73, MrVicho13, Koby Live, micheal brennan, Tyler, Rignonkmalk, Big Gucci Nelson, Rokas Krikščiūnas, Aksel Hansen
+    StrangerX-01, Gusepe73, MrVicho13, Koby Live, micheal brennan, Tyler, Rignonkmalk,
+    Big Gucci Nelson, Rokas Krikščiūnas, Aksel Hansen
