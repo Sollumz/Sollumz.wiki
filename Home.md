@@ -14,7 +14,7 @@ Thanks for using Sollumz!
 ## Requirements
 
   * Blender 3.0 or greater (3.3 is recommended)- [blender.org](http://www.blender.org/download/)
-  * Blender language set to English
+  * Blender language set to **English**
   * CodeWalker Dev 44 or later. [Download](https://cdn.discordapp.com/attachments/351357358460370944/1002916550153613322/CodeWalker30_dev44.zip)
 
 ## Installation
@@ -48,4 +48,8 @@ Thanks, everyone for supporting!
     
     StrangerX-01, Gusepe73, MrVicho13, Koby Live, micheal brennan, Tyler, Rignonkmalk,
     Big Gucci Nelson, Rokas Krikščiūnas, Aksel Hansen, BuLLe MaMzel, Splak's Workshop,
-    MrRussian TV, Kozzren, NekMonn, Helenius, MidgetSSD, Nik0, MEJSON, D1nHD, Ian An, Apollo Developments
+    MrRussian TV, Kozzren, NekMonn, Helenius, MidgetSSD, Nik0, MEJSON, D1nHD, Ian An, Apollo Developments,
+    Ori., Alex Harris, Onslaught, CashYosh, Sven K., GOM, BRD ., Jael Jimenez, Radu, Tolgahan Toprak, Abdul,
+    Kevin Carmody, Cecil Sherman, KlutchGaming, Matthew, MochaV2, hffskvv, Clemens, Nils van Lück, Ryan Moritz,
+    Mond, Lucas Christensen, Roy Smith, BigDaddyDeath, L'Kid, Max Link, Вадим Афанасьев, Boozoter, Eu KA,
+    Timon Braeckeveldt, Ragnar STröberg, kyle thomas, yarukizero, mnsb223_TTV, moka, Nettie Thelin
