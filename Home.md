@@ -20,15 +20,16 @@ Thanks for using Sollumz!
 ## Installation
 
   1. Go to the [Sollumz GitHub repository](https://github.com/Skylumz/Sollumz)
-  1. Press the big green button that says `Code`
-  1. Click `Download ZIP` and DO NOT unzip it
-  1. Start Blender
-  1. Click menu _`File > User Preferences...`_
-  1. Activate the _`Addons`_ section
-  1. Click _`Install...`_ button at the top (Make sure you don't have `Enabled Add-ons Only` checked)
-  1. Open the downloaded archive
-  1. The following entry should be shown: _`Import-Export: Sollumz`_
-  1. Check the checkbox on the left
+  2. Press the big green button that says `Code`
+  3. Click `Download ZIP` and DO NOT unzip it
+  4. Start Blender
+  5. Ensure Blender language is set to English
+  6. Click menu _`File > User Preferences...`_
+  7. Activate the _`Addons`_ section
+  8. Click _`Install...`_ button at the top (Make sure you don't have `Enabled Add-ons Only` checked)
+  9. Open the downloaded archive
+  10. The following entry should be shown: _`Import-Export: Sollumz`_
+  11. Check the checkbox on the left to enable plug-in
 
 ## :heart: Support Sollumz
 Support the development of Sollumz by [becoming a patron](https://www.patreon.com/coltfox), and get recognized below!
