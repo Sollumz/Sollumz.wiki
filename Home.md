@@ -24,12 +24,22 @@ Thanks for using Sollumz!
   3. Click `Download ZIP` and DO NOT unzip it
   4. Start Blender
   5. Ensure Blender language is set to English
-  6. Click menu _`File > User Preferences...`_
+  6. Click menu _`Edit > Preferences...`_
   7. Activate the _`Addons`_ section
   8. Click _`Install...`_ button at the top (Make sure you don't have `Enabled Add-ons Only` checked)
   9. Open the downloaded archive
   10. The following entry should be shown: _`Import-Export: Sollumz`_
   11. Check the checkbox on the left to enable plug-in
+  12. Restart Blender
+
+## Updating the Plug-in
+
+  1. Start Blender
+  2. Click menu _`Edit > Preferences...`_
+  7. Activate the _`Addons`_ section
+  4. Locate _`Import-Export: Sollumz`_ plug-in
+  5. Expand and click remove.
+  6. Restart Blender and follow installation instructions above, do not install new version over old version
 
 ## :heart: Support Sollumz
 Support the development of Sollumz by [becoming a patron](https://www.patreon.com/coltfox), and get recognized below!
