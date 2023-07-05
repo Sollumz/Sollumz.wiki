@@ -43,13 +43,3 @@ Thanks for using Sollumz!
 
 ## :heart: Support Sollumz
 Support the development of Sollumz by [becoming a patron](https://www.patreon.com/coltfox), and get recognized below!
-
-Thanks, everyone for supporting!
-    
-    StrangerX-01, Gusepe73, MrVicho13, Koby Live, micheal brennan, Tyler, Rignonkmalk,
-    Big Gucci Nelson, Rokas Krikščiūnas, Aksel Hansen, BuLLe MaMzel, Splak's Workshop,
-    MrRussian TV, Kozzren, NekMonn, Helenius, MidgetSSD, Nik0, MEJSON, D1nHD, Ian An, Apollo Developments,
-    Ori., Alex Harris, Onslaught, CashYosh, Sven K., GOM, BRD ., Jael Jimenez, Radu, Tolgahan Toprak, Abdul,
-    Kevin Carmody, Cecil Sherman, KlutchGaming, Matthew, MochaV2, hffskvv, Clemens, Nils van Lück, Ryan Moritz,
-    Mond, Lucas Christensen, Roy Smith, BigDaddyDeath, L'Kid, Max Link, Вадим Афанасьев, Boozoter, Eu KA,
-    Timon Braeckeveldt, Ragnar STröberg, kyle thomas, yarukizero, mnsb223_TTV, moka, Nettie Thelin
