@@ -40,6 +40,3 @@ Thanks for using Sollumz!
   4. Locate _`Import-Export: Sollumz`_ plug-in
   5. Expand and click remove.
   6. Restart Blender and follow installation instructions above, do not install new version over old version
-
-## :heart: Support Sollumz
-Support the development of Sollumz by [becoming a patron](https://www.patreon.com/coltfox), and get recognized below!
