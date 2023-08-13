@@ -1,3 +1,6 @@
+**Note:** A new wiki is in the works at https://sollumz.gitbook.io/ for Sollumz 2.0.
+***
+
 Welcome to Sollumz — a GTA V modding suite for Blender.
 
 Here you will find all the information you need to get started using Sollumz.
@@ -10,33 +13,3 @@ Thanks for using Sollumz!
 * A basic understanding of Blender and 3D modeling. ([This is a great place to start](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD))
 * A basic understanding of modding in GTA V including using Codewalker.
 * A basic understanding of the RAGE file formats. More tutorials for beginners related to this plugin will eventually be made.
-
-## Requirements
-
-  * Blender 3.4.1 or later - [blender.org](http://www.blender.org/download/)
-  * Blender language **MUST** be set to **English**
-  * Latest version of CodeWalker (Dev 44 at time of writing). [Download](https://cdn.discordapp.com/attachments/351357358460370944/1002916550153613322/CodeWalker30_dev44.zip)
-
-## Installation
-
-  1. Go to the [Sollumz GitHub repository](https://github.com/Skylumz/Sollumz)
-  2. Press the big green button that says `Code`
-  3. Click `Download ZIP` and DO NOT unzip it
-  4. Start Blender
-  5. Ensure Blender language is set to English
-  6. Click menu _`Edit > Preferences...`_
-  7. Activate the _`Addons`_ section
-  8. Click _`Install...`_ button at the top (Make sure you don't have `Enabled Add-ons Only` checked)
-  9. Open the downloaded archive
-  10. The following entry should be shown: _`Import-Export: Sollumz`_
-  11. Check the checkbox on the left to enable plug-in
-  12. Restart Blender
-
-## Updating the Plug-in
-
-  1. Start Blender
-  2. Click menu _`Edit > Preferences...`_
-  7. Activate the _`Addons`_ section
-  4. Locate _`Import-Export: Sollumz`_ plug-in
-  5. Expand and click remove.
-  6. Restart Blender and follow installation instructions above, do not install new version over old version
