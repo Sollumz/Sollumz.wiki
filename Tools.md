@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 ### Accessing the tools
 The tools menu can be found in the 3D view sidebar
 
