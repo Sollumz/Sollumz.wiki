@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 ## Briefly ##
 In this tutorial we will import cabrio roof animation, slightly edit it and export to game.
 
