@@ -1,4 +1,4 @@
-**Note:** A new wiki is in the works at https://docs.sollumz.org/ for Sollumz 2.0+.
+## **Note: ** The new wiki is at https://docs.sollumz.org/.
 ***
 
 Welcome to Sollumz — a GTA V modding suite for Blender.
