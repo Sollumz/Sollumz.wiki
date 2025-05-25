@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 **Note:** This tutorial uses the new ytyp tools which are unreleased, so you must download Sollumz from the Github repo to follow along. Just note that some features can break on the Github repo since it is being actively developed.
 
 ***
