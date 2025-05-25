@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 # Frequently Asked Questions
 
 ## What is Sollumz capable of?
