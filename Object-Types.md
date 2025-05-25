@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 ## Static Collisions (.ybn.xml)
 ### Bound Composite
 The base object for a static collision. All other collision objects are parented to this object.
