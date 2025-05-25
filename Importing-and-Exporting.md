@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 ## Drawable (.ydr.xml)
 ### Importing
 Ensure the .ydr.xml is present with a folder (of the same name of the YDR file) containing all embedded textures of that YDR.
