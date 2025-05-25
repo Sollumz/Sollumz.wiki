@@ -1,3 +1,6 @@
+### **Note: ** The new wiki is at https://docs.sollumz.org/.
+***
+
 Let's say I've got this nice cottage modeled, but when I try to walk my GTA V character into the cottage to relax after a long day of mercilessly murdering the citizens of Los Santos I fall right through! That's where collisions come into play.
 
 In this tutorial, we will create a YBN from this cottage model
