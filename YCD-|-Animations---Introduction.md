@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 Finally, as one person said - after 5 years, Sollumz now officially supports animation Import and Export. But before we start making animations, lets take a look on how **.YCD** works.
 ***
 **.YCD** is a Clip Dictionary that consists of two basic parts - Animations and Clips.
