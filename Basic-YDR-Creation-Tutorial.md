@@ -1,3 +1,6 @@
+### Note: The new wiki is at https://docs.sollumz.org/.
+***
+
 Franklin has just modeled himself a beautiful vacation cottage in Blender. Now he wonders, "HOW DO I GET MY BEAUTIFUL COTTAGE IN LOS SANTOS?" [Drawables](https://github.com/Skylumz/Sollumz/wiki/Object-Types#drawable) allow him to do this.
 
 In this tutorial, we will create a YDR from this cottage model
